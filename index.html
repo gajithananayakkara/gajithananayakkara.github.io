@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Gajitha Nanayakkara — Robotics Researcher</title>
-  <meta name="description" content="Gajitha Nanayakkara: robotics researcher at the NISAR Laboratory, Kyoto University of Advanced Science. Robotic grasping, space robotics, mechanism design and haptic teleoperation." />
-  <meta property="og:title" content="Gajitha Nanayakkara — Robotics Researcher" />
-  <meta property="og:description" content="Robotic grasping, space robotics, mechanism design and haptic teleoperation." />
+  <title>Gajitha Nanayakkara · Robotics Researcher &amp; Engineer</title>
+  <meta name="description" content="Gajitha Nanayakkara is a graduate researcher at the NISAR Laboratory, Kyoto University of Advanced Science, working on robotic grasping and manipulation, space robotics, mechanism design and haptic teleoperation." />
+  <meta property="og:title" content="Gajitha Nanayakkara · Robotics Researcher &amp; Engineer" />
+  <meta property="og:description" content="Robotic grasping and manipulation, space robotics, mechanism design and haptic teleoperation." />
   <meta property="og:image" content="https://gajithananayakkara.github.io/assets/images/teach_2.jpg" />
-  <meta name="color-scheme" content="light dark" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231f3a68'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Georgia,serif'>GN</text></svg>" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0a0a'/><text x='50' y='64' font-size='42' font-weight='700' text-anchor='middle' fill='%23d4af37' font-family='Arial,sans-serif'>GN</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- The full CV is served from assets/cv.pdf (linked in the header, intro and publications). -->
+  <!-- The full CV is served from assets/cv.pdf. -->
 
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
@@ -24,118 +24,182 @@
       <ul class="nav-links">
         <li class="hide-sm"><a href="#research">Research</a></li>
         <li class="hide-sm"><a href="#publications">Publications</a></li>
+        <li class="hide-sm"><a href="#background">Background</a></li>
         <li class="hide-sm"><a href="#contact">Contact</a></li>
-        <li><a class="nav-cv" href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
+        <li><a class="pill gold small" href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="top">
-    <!-- ============ INTRO ============ -->
-    <section class="intro wrap">
-      <div class="intro-text">
-        <p class="eyebrow">Robotics Researcher · Kyoto, Japan</p>
-        <h1>I help robots grasp, manipulate and be teleoperated reliably.</h1>
-        <p class="lead">I'm Gajitha Nanayakkara, an M.Eng. student at Kyoto University of Advanced Science (GPA 3.9/4.0), researching interpretable, model-based methods for robotic grasping in the <a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Laboratory</a> under Dr. Sajid Nisar.</p>
-        <p class="lead">I have 12 publications and submissions, 4 presented as speaker, and teach as a TA across 11 engineering and mathematics courses.</p>
-        <div class="actions">
-          <a class="btn primary" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV</a>
-          <a class="btn" href="mailto:gajitha17@gmail.com">Get in touch</a>
+    <!-- ============ HERO (dark) ============ -->
+    <section class="hero dark">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Robotics &amp; Mechatronics</p>
+          <h1>Gajitha Nanayakkara</h1>
+          <p class="subtitle">Robotics Researcher &amp; Engineer</p>
+          <p class="lead">I am a graduate researcher in the <a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Laboratory</a> at Kyoto University of Advanced Science, supervised by Dr.&nbsp;Sajid Nisar. My work concerns how robots grasp and manipulate objects, combining analytical modelling, mechanism design and physical prototyping.</p>
+          <ul class="topics" aria-label="Research areas">
+            <li>Grasping</li><li>Space Robotics</li><li>Mechanism Design</li><li>Haptics</li>
+          </ul>
+          <div class="actions">
+            <a class="pill gold" href="#research">View Research</a>
+            <a class="pill outline" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV</a>
+          </div>
         </div>
-        <ul class="links">
+        <figure class="hero-photo">
+          <img src="assets/images/teach_2.jpg" alt="Gajitha Nanayakkara presenting in a lecture room" width="1200" height="1001" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH (light) ============ -->
+    <section id="research" class="light">
+      <div class="wrap">
+        <p class="kicker">Research</p>
+        <h2>Research interests</h2>
+        <p class="section-lead">I am interested in interpretable, model-based approaches to robotic manipulation: understanding why a grasp or mechanism works, so that its behaviour can be predicted rather than learned by trial and error.</p>
+
+        <div class="cards">
+          <article class="card">
+            <p class="card-tag">Master's thesis</p>
+            <h3>Robotic grasping &amp; manipulation</h3>
+            <p>Towards a “periodic table” of robotic grasps: classifying grasps by their contact structure, modelling the forces and disturbances each can resist, and using this to select a grasp for a given object and task. Evaluated in simulation on three structurally different robot hands.</p>
+            <p class="card-venue">HMDS 2027 · RSJ 2024</p>
+          </article>
+          <article class="card">
+            <p class="card-tag">Dynamics &amp; identification</p>
+            <h3>Space robotics</h3>
+            <p>A closed-form method for identifying the mass and inertia of a payload captured by a free-floating space manipulator, using only joint encoders and a gyroscope, together with haptic interfaces for orbital-servicing tasks.</p>
+            <p class="card-venue">iSpaRo 2026 · HMDS 2027</p>
+          </article>
+          <article class="card">
+            <p class="card-tag">Design &amp; kinematics</p>
+            <h3>Mechanism design</h3>
+            <p>A remote-centre-of-motion surgical manipulator developed with Worcester Polytechnic Institute, and a closed-chain five-bar leg for bipedal robots with a mode-switching linear–rotary actuator.</p>
+            <p class="card-venue">AROB 2025 · RSJ 2025 · AROB 2026 · ICCAS 2026</p>
+          </article>
+          <article class="card">
+            <p class="card-tag">Sensing &amp; interfaces</p>
+            <h3>Haptics &amp; soft robotics</h3>
+            <p>A low-cost IMU glove for teleoperating robotic fingers, force-feedback hand assessment, pressure-informed stability of soft grippers, and hyperelastic models of 3D-printable TPU.</p>
+            <p class="card-venue">AROB 2025 · HMDS 2027</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS (warm light) ============ -->
+    <section id="publications" class="warm">
+      <div class="wrap">
+        <p class="kicker">Publications</p>
+        <h2>Selected publications</h2>
+        <ol class="pubs">
+          <li>
+            <span class="pyear">2027</span>
+            <div>
+              <p class="pt">Predicting Disturbance Resistance of a Soft Pneumatic Gripper from Measured Contact Pressure</p>
+              <p class="pa"><b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</p>
+              <p class="pv">Int. Symp. on Heterogeneous and Multi-Domain Systems (HMDS), accepted abstract</p>
+            </div>
+          </li>
+          <li>
+            <span class="pyear">2026</span>
+            <div>
+              <p class="pt">Closed-Form Identification Framework of Captured Payload Inertia for a Free-Floating Space Manipulator</p>
+              <p class="pa"><b>G. G. Nanayakkara</b>, K. H. Joshi, S. Nisar</p>
+              <p class="pv">International Conference on Space Robotics (iSpaRo)</p>
+            </div>
+          </li>
+          <li>
+            <span class="pyear">2026</span>
+            <div>
+              <p class="pt">Design and Kinematic Analysis of a Five-Bar Closed-Chain Bipedal Leg Architecture</p>
+              <p class="pa">M. G. Chandramohan, <b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</p>
+              <p class="pv">Int. Conf. on Control, Automation and Systems (ICCAS)</p>
+            </div>
+          </li>
+          <li>
+            <span class="pyear">2025</span>
+            <div>
+              <p class="pt">Minimalist IMU-Based Glove for Real-Time Finger Tracking for Robot Teleoperation</p>
+              <p class="pa"><b>J. A. G. G. Nanayakkara</b>, P. Suriyasomboon, S. Nisar</p>
+              <p class="pv">Int. Symp. on Artificial Life and Robotics (AROB)</p>
+            </div>
+          </li>
+          <li>
+            <span class="pyear">2025</span>
+            <div>
+              <p class="pt">Design and Realization of a Surgical Manipulator Based on 2-DoF Remote-Center-of-Motion Planar Mechanism</p>
+              <p class="pa">A. Thapliya, M. Kirwan, <b>G. Nanayakkara</b>, A. Powell, C. Chamzas, S. Nisar</p>
+              <p class="pv">Int. Symp. on Artificial Life and Robotics (AROB)</p>
+            </div>
+          </li>
+          <li>
+            <span class="pyear">2024</span>
+            <div>
+              <p class="pt">Determining the Minimal Number of Contact Points for Stable Grasping: An Investigation Using the Grasp Matrix and Quality Indices</p>
+              <p class="pa"><b>G. Nanayakkara</b>, K. Meitani, J. Char, F. Haque, N. Ranadive, A. Majumder, S. Nisar</p>
+              <p class="pv">Annual Conference of the Robotics Society of Japan (RSJ)</p>
+            </div>
+          </li>
+        </ol>
+        <p class="more">The complete list is in my <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>.</p>
+      </div>
+    </section>
+
+    <!-- ============ BACKGROUND (dark) ============ -->
+    <section id="background" class="dark alt">
+      <div class="wrap">
+        <p class="kicker">Background</p>
+        <h2>Education &amp; experience</h2>
+        <div class="bg-grid">
+          <ul class="timeline">
+            <li><span class="when">2025 – present</span><p class="what">Master of Engineering</p><p class="where">Mechanical and Electrical Systems Engineering, Kyoto University of Advanced Science</p></li>
+            <li><span class="when">2021 – 2025</span><p class="what">Bachelor of Engineering</p><p class="where">Mechanical and Electrical Systems Engineering, Kyoto University of Advanced Science</p></li>
+            <li><span class="when">2023 – present</span><p class="what">Teaching Assistant</p><p class="where">Undergraduate courses in robotics, mechatronics and engineering mathematics, Kyoto University of Advanced Science</p></li>
+            <li><span class="when">2026</span><p class="what">Intern, International Sales and Marketing</p><p class="where">J. MORITA MFG. CORP., Kyoto</p></li>
+          </ul>
+          <div class="skills">
+            <h3>Tools &amp; methods</h3>
+            <ul class="chips">
+              <li>MATLAB</li><li>Simulink</li><li>Python</li><li>C / C++</li><li>ROS 2</li><li>MuJoCo</li><li>Unity</li>
+              <li>Kinematics</li><li>Dynamics</li><li>Control</li><li>FEA (Ansys)</li><li>Autodesk Fusion</li><li>3D printing</li>
+              <li>Arduino</li><li>STM32</li><li>Raspberry Pi</li>
+            </ul>
+            <h3>Languages</h3>
+            <p>Sinhala, English, Japanese, French</p>
+            <h3>Beyond research</h3>
+            <p>I have represented Sri Lanka in international chess and was a founding member of my university's chess circle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT (dark) ============ -->
+    <section id="contact" class="dark contact">
+      <div class="wrap">
+        <p class="kicker">Contact</p>
+        <h2>Get in touch</h2>
+        <p class="section-lead">I welcome enquiries about research collaboration, doctoral positions and robotics engineering roles.</p>
+        <p><a class="email" href="mailto:gajitha17@gmail.com">gajitha17@gmail.com</a></p>
+        <ul class="social">
           <li><a href="https://www.linkedin.com/in/gajitha-nanayakkara-58500920a" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="https://github.com/gajithananayakkara" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Lab</a></li>
+          <li><a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Laboratory</a></li>
+          <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
           <!-- EDIT: <li><a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar</a></li> -->
         </ul>
       </div>
-      <figure class="intro-photo">
-        <img src="assets/images/teach_2.jpg" alt="Gajitha Nanayakkara presenting in a lecture room" width="1200" height="1001" />
-      </figure>
-    </section>
-
-    <!-- ============ RESEARCH ============ -->
-    <section id="research" class="wrap">
-      <h2>Research</h2>
-      <div class="areas">
-        <article>
-          <h3>Robotic grasping</h3>
-          <p>A “periodic table” of grasps that predicts what each grasp can resist and selects the right one for an object and task. Validated on three robot hands across 6,508 simulated grasps.</p>
-          <p class="venue">M.Eng. thesis · HMDS 2027 · RSJ 2024</p>
-        </article>
-        <article>
-          <h3>Space robotics</h3>
-          <p>Identifying the mass and inertia of a payload captured by a free-floating manipulator using only joint encoders and a gyroscope.</p>
-          <p class="venue">iSpaRo 2026</p>
-        </article>
-        <article>
-          <h3>Mechanism design</h3>
-          <p>A remote-centre-of-motion surgical manipulator built with Worcester Polytechnic Institute, and a singularity-free five-bar bipedal leg.</p>
-          <p class="venue">AROB 2025 · RSJ 2025 · ICCAS 2026</p>
-        </article>
-        <article>
-          <h3>Haptics &amp; teleoperation</h3>
-          <p>A low-cost IMU glove for robot-hand control, and force-feedback interfaces for hand assessment and orbital servicing.</p>
-          <p class="venue">AROB 2025 · HMDS 2027</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ PUBLICATIONS ============ -->
-    <section id="publications" class="wrap">
-      <h2>Selected publications</h2>
-      <ol class="pubs">
-        <li>
-          <span class="pt">Closed-Form Identification Framework of Captured Payload Inertia for a Free-Floating Space Manipulator</span>
-          <span class="pa"><b>G. G. Nanayakkara</b>, K. H. Joshi, S. Nisar</span>
-          <span class="pv">iSpaRo 2026</span>
-        </li>
-        <li>
-          <span class="pt">Predicting Disturbance Resistance of a Soft Pneumatic Gripper from Measured Contact Pressure</span>
-          <span class="pa"><b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</span>
-          <span class="pv">HMDS 2027 · accepted</span>
-        </li>
-        <li>
-          <span class="pt">Minimalist IMU-Based Glove for Real-Time Finger Tracking for Robot Teleoperation</span>
-          <span class="pa"><b>J. A. G. G. Nanayakkara</b>, P. Suriyasomboon, S. Nisar</span>
-          <span class="pv">AROB 2025</span>
-        </li>
-        <li>
-          <span class="pt">Design and Realization of a Surgical Manipulator Based on 2-DoF Remote-Center-of-Motion Planar Mechanism</span>
-          <span class="pa">A. Thapliya, M. Kirwan, <b>G. Nanayakkara</b>, A. Powell, C. Chamzas, S. Nisar</span>
-          <span class="pv">AROB 2025</span>
-        </li>
-        <li>
-          <span class="pt">Determining the Minimal Number of Contact Points for Stable Grasping</span>
-          <span class="pa"><b>G. Nanayakkara</b>, K. Meitani, J. Char, F. Haque, N. Ranadive, A. Majumder, S. Nisar</span>
-          <span class="pv">RSJ 2024</span>
-        </li>
-      </ol>
-      <p class="more">Full list of 12 publications in my <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>.</p>
-    </section>
-
-    <!-- ============ AT A GLANCE ============ -->
-    <section class="wrap">
-      <h2>At a glance</h2>
-      <ul class="glance">
-        <li><span class="when">2025 – 2027</span><span>M.Eng., Mechanical &amp; Electrical Systems Engineering, Kyoto University of Advanced Science</span></li>
-        <li><span class="when">2021 – 2025</span><span>B.Eng., Mechanical &amp; Electrical Systems Engineering, Kyoto University of Advanced Science</span></li>
-        <li><span class="when">2023 – now</span><span>Teaching Assistant, 11 undergraduate engineering and mathematics courses</span></li>
-        <li><span class="when">2026</span><span>Intern, J. MORITA MFG. CORP. (medical devices)</span></li>
-      </ul>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="wrap contact">
-      <h2>Contact</h2>
-      <p>I'm open to PhD positions, research collaborations and robotics engineering roles.</p>
-      <p><a class="email" href="mailto:gajitha17@gmail.com">gajitha17@gmail.com</a></p>
     </section>
   </main>
 
-  <footer class="wrap">
-    <span>© <span id="year"></span> Gajitha Nanayakkara</span>
-    <span>Kyoto, Japan</span>
+  <footer class="dark">
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Gajitha Nanayakkara</span>
+      <span>Kyoto, Japan</span>
+    </div>
   </footer>
 
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
