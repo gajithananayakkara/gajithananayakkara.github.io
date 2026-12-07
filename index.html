@@ -3,201 +3,278 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Gajitha Nanayakkara · Robotics Researcher &amp; Engineer</title>
+  <title>Gajitha Nanayakkara · Robotics Engineer &amp; Researcher</title>
   <meta name="description" content="Gajitha Nanayakkara is a robotics engineer and graduate researcher at the NISAR Laboratory, Kyoto University of Advanced Science, working across mechanism design, medical and legged robots, space robotics, haptics and soft robotics." />
-  <meta property="og:title" content="Gajitha Nanayakkara · Robotics Researcher &amp; Engineer" />
-  <meta property="og:description" content="Robotics engineer: mechanism design, medical and legged robots, space robotics, haptics and soft robotics." />
+  <meta property="og:title" content="Gajitha Nanayakkara · Robotics Engineer &amp; Researcher" />
+  <meta property="og:description" content="I design, model and build robots: surgical manipulators, legged mechanisms, space systems, haptic interfaces and soft robots." />
   <meta property="og:image" content="https://gajithananayakkara.github.io/assets/images/hero-presenting.jpg" />
   <meta name="theme-color" content="#0a0e17" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill=%27%230b1a33%27/><text x='50' y='64' font-size='42' font-weight='700' text-anchor='middle' fill=%27white%27 font-family='Arial,sans-serif'>GN</text></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill=%27%237aa2e3%27/><text x='50' y='63' font-size='38' font-weight='700' text-anchor='middle' fill=%27%230a0e17%27 font-family='Arial,sans-serif'>GN</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
-      <a href="#top" class="brand">Gajitha Nanayakkara</a>
+      <a href="#top" class="brand" aria-label="Go to the top"><span class="mono-badge">GN</span><span>Gajitha Nanayakkara</span></a>
       <ul class="nav-links">
-        <li class="hide-sm"><a href="#research">Work</a></li>
+        <li class="hide-sm"><a href="#about">About</a></li>
+        <li class="hide-sm"><a href="#work">Work</a></li>
         <li class="hide-sm"><a href="#publications">Publications</a></li>
         <li class="hide-sm"><a href="#education">Education</a></li>
         <li class="hide-sm"><a href="#contact">Contact</a></li>
-        <li><a class="pill primary small" href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
+        <li><a class="pill accent small" href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
       </ul>
     </nav>
+    <div class="progress" aria-hidden="true"><span></span></div>
   </header>
 
   <main id="top">
     <!-- ============ HERO ============ -->
-    <section class="hero">
+    <section class="hero dark">
       <div class="wrap hero-grid">
         <div class="hero-text reveal">
-          <p class="kicker">Robotics &amp; Mechatronics · Kyoto</p>
-          <h1>Gajitha Nanayakkara</h1>
-          <p class="role">Robotics engineer &amp; researcher</p>
-          <p class="lead">I design, model and build robots, from surgical manipulators and legged mechanisms to haptic interfaces and space systems. Graduate researcher at the <a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR&nbsp;Laboratory</a>, Kyoto University of Advanced Science.</p>
-          <ul class="topics" aria-label="Areas of work">
-            <li>Mechanism design</li><li>Medical robotics</li><li>Legged robots</li><li>Space robotics</li><li>Haptics</li><li>Soft robotics</li><li>Grasping</li>
-          </ul>
+          <div class="profile">
+            <img src="assets/images/portrait.jpg" alt="Portrait of Gajitha Nanayakkara" width="400" height="400" />
+            <div>
+              <p class="mono">M.Eng. student · Robotics engineer</p>
+              <p class="profile-name">Gajitha Nanayakkara</p>
+              <p class="mono dim"><a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Lab</a> · Kyoto University of Advanced Science</p>
+            </div>
+          </div>
+          <p class="mono kicker">From model to prototype</p>
+          <h1>I design, model and build <em>robots.</em></h1>
+          <p class="lead">Surgical manipulators, legged mechanisms, space systems, haptic interfaces and soft robots, taken from analysis to working hardware.</p>
           <div class="actions">
-            <a class="pill primary" href="#research">See my work</a>
-            <a class="pill ghost" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV</a>
+            <a class="pill accent" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="pill ghost" href="#publications">View publications</a>
           </div>
         </div>
-        <figure class="hero-photo reveal">
-          <img src="assets/images/hero-presenting.jpg" alt="Gajitha Nanayakkara presenting research at a conference" width="1500" height="1500" />
-        </figure>
+
+        <div class="collage reveal" aria-label="Selected projects">
+          <a class="tile t1" href="#project-rcm"><img src="assets/images/gfx/rcm.svg" alt="Diagram of a parallelogram surgical manipulator pivoting about the incision point" width="480" height="360" /><span class="tile-cap"><span class="mono">01 · Medical</span>Surgical RCM manipulator</span></a>
+          <a class="tile t2" href="#project-leg"><img src="assets/images/gfx/leg.svg" alt="Diagram of a five-bar robot leg with an adjustable link" width="480" height="360" /><span class="tile-cap"><span class="mono">02 · Legged</span>Five-bar bipedal leg</span></a>
+          <a class="tile t3" href="#project-space"><img src="assets/images/gfx/space.svg" alt="Diagram of a free-floating spacecraft arm holding an unknown payload" width="480" height="360" /><span class="tile-cap"><span class="mono">03 · Space</span>Payload identification</span></a>
+        </div>
       </div>
     </section>
 
-    <!-- ============ RESEARCH ============ -->
-    <section id="research">
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="light">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="kicker">Work</p>
-          <h2>From model to prototype</h2>
-          <p class="section-lead">Medical, legged, space and soft robots. Each project runs from analysis to working hardware.</p>
+        <p class="mono label reveal">01 / About</p>
+        <div class="about-grid">
+          <figure class="about-photo reveal">
+            <img src="assets/images/hero-presenting.jpg" alt="Gajitha Nanayakkara presenting research at a conference" width="1500" height="1500" loading="lazy" />
+          </figure>
+          <div class="reveal">
+            <p class="about-lead">I am a robotics engineer and graduate researcher in the <a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Laboratory</a> at Kyoto University of Advanced Science, supervised by Dr.&nbsp;Sajid&nbsp;Nisar.</p>
+            <p class="about-body">My work spans mechanism design, medical and legged robots, space robotics, haptic interfaces and soft robotics. I like problems that need both a clear model and a physical prototype.</p>
+            <dl class="facts">
+              <div><dt class="mono">Based in</dt><dd>Kyoto, Japan</dd></div>
+              <div><dt class="mono">Research group</dt><dd>NISAR Lab, KUAS</dd></div>
+              <div><dt class="mono">Education</dt><dd>M.Eng. 2027 (expected)</dd></div>
+            </dl>
+          </div>
         </div>
+
         <ul class="caps reveal" aria-label="What I do">
-          <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="24" r="3"/><circle cx="16" cy="10" r="3"/><circle cx="25" cy="21" r="3"/><path d="M10 22l5-9M18.5 12l5 7"/></svg><h3>Mechanism design</h3><p>Linkages, kinematics and CAD</p></li>
+          <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="24" r="3"/><circle cx="16" cy="10" r="3"/><circle cx="25" cy="21" r="3"/><path d="M10 22l5-9M18.5 12l5 7"/></svg><h3>Mechanism design</h3><p>Linkages, kinematics, CAD</p></li>
           <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27V5M4 27h24"/><path d="M6 23c5-1 7-12 12-12s6 6 9 7"/></svg><h3>Modelling &amp; analysis</h3><p>Dynamics, grasp models, FEA</p></li>
           <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="8" width="16" height="16" rx="2"/><path d="M12 8V4M16 8V4M20 8V4M12 28v-4M16 28v-4M20 28v-4M8 12H4M8 20H4M28 12h-4M28 20h-4"/></svg><h3>Electronics &amp; control</h3><p>Microcontrollers, motors, ROS&nbsp;2</p></li>
           <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26h20M9 26V14h14v12M12 14V8h8v6"/><path d="M14 20h4"/></svg><h3>Prototyping</h3><p>3D printing, fabrication, testing</p></li>
         </ul>
+      </div>
+    </section>
 
-        <div class="figs">
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/rcm-manipulator.jpg" alt="Prototype surgical manipulator built from black linkages, with its remote centre of motion marked in red" width="946" height="818" loading="lazy" /></div>
-            <figcaption><span class="tag">Medical robotics · with WPI</span><h3>Surgical RCM manipulator</h3><span class="venue">AROB 2025</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/fivebar-leg.jpg" alt="CAD model of a five-bar closed-chain robot leg with its adjustable link and linear actuator highlighted" width="671" height="780" loading="lazy" /></div>
-            <figcaption><span class="tag">Legged robots</span><h3>Five-bar bipedal leg</h3><span class="venue">RSJ 2025 · ICCAS 2026</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/mode-switch.svg" alt="Diagram: one DC motor and a servo selector switch between rotary output and linear lead-screw extension" width="400" height="300" loading="lazy" /></div>
-            <figcaption><span class="tag">Actuation</span><h3>Linear–rotary mode switching</h3><span class="venue">AROB 2026</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/space-payload.jpg" alt="Planar model of a free-floating base with a two-link arm holding a payload of unknown mass and inertia" width="867" height="530" loading="lazy" /></div>
-            <figcaption><span class="tag">Space robotics</span><h3>Payload identification in orbit</h3><span class="venue">iSpaRo 2026</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/imu-glove.jpg" alt="A gloved hand with IMU sensors next to a robotic finger with labelled MCP, PIP and DIP joints" width="805" height="534" loading="lazy" /></div>
-            <figcaption><span class="tag">Teleoperation</span><h3>Minimalist IMU glove</h3><span class="venue">AROB 2025</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/haptic-assessment.svg" alt="Diagram: a force-feedback glove exchanges finger motion and resistive force with assessment games, producing a hand profile" width="400" height="300" loading="lazy" /></div>
-            <figcaption><span class="tag">Haptics</span><h3>Gamified hand-motor assessment</h3><span class="venue">HMDS 2027</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/tpu-process.svg" alt="Diagram of four steps: print TPU specimens, tensile test, fit hyperelastic models, simulate a soft part with FEA" width="400" height="300" loading="lazy" /></div>
-            <figcaption><span class="tag">Soft robotics · materials</span><h3>Characterising flexible TPU</h3><span class="venue">AROB 2025</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/grasp-pressure.jpg" alt="Cross-section of a cylinder held by three soft fingers, showing pressure-sensing pads, normal tractions and an applied tilt moment" width="807" height="779" loading="lazy" /></div>
-            <figcaption><span class="tag">Grasping</span><h3>Pressure-informed grasp stability</h3><span class="venue">HMDS 2027</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/work/gel-gradient.jpg" alt="Automated rig with two syringe injectors, a mixer, a bifurcating tube and a mould" width="676" height="1109" loading="lazy" /></div>
-            <figcaption><span class="tag">Lab automation</span><h3>Automated gel-gradient system</h3><span class="venue">RSJ 2024</span></figcaption>
-          </figure>
+    <!-- ============ WORK ============ -->
+    <section id="work" class="light alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <p class="mono label">02 / Selected work</p>
+            <h2>Selected projects</h2>
+          </div>
+          <p class="sec-note">Four research stories across medical, legged, space and soft robotics, each from model to hardware.</p>
+        </div>
+
+        <article class="story" id="project-rcm">
+          <div class="story-fig reveal"><img src="assets/images/gfx/rcm.svg" alt="Parallelogram linkage holding a surgical tool that pivots about a fixed point at the body wall" width="480" height="360" loading="lazy" /><span class="num">01</span></div>
+          <div class="story-text reveal">
+            <p class="mono tag">Medical robotics · with WPI</p>
+            <h3>Surgical RCM manipulator</h3>
+            <p>A compact surgical manipulator whose planar linkage keeps the instrument pivoting about the incision, tested in teleoperated peg-transfer and path-following tasks.</p>
+            <dl class="stats">
+              <div><dt class="mono">Mechanism</dt><dd>2-DoF RCM</dd></div>
+              <div><dt class="mono">Pitch / yaw</dt><dd>35°</dd></div>
+              <div><dt class="mono">Presented</dt><dd>AROB 2025</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="story flip" id="project-leg">
+          <div class="story-fig reveal"><img src="assets/images/gfx/leg.svg" alt="Five-bar closed-chain leg with its adjustable link highlighted and a dashed foot path" width="480" height="360" loading="lazy" /><span class="num">02</span></div>
+          <div class="story-text reveal">
+            <p class="mono tag">Legged robots · actuation</p>
+            <h3>Five-bar bipedal leg</h3>
+            <p>A closed-chain leg with an adjustable link, driven by one motor that switches between rotary and linear modes to recover the versatility of a serial leg.</p>
+            <dl class="stats">
+              <div><dt class="mono">Architecture</dt><dd>Five-bar</dd></div>
+              <div><dt class="mono">Mode switch</dt><dd>0.34–0.65 s</dd></div>
+              <div><dt class="mono">Presented</dt><dd>ICCAS 2026</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="story" id="project-space">
+          <div class="story-fig reveal"><img src="assets/images/gfx/space.svg" alt="Free-floating spacecraft with a two-link arm holding a payload of unknown mass and inertia" width="480" height="360" loading="lazy" /><span class="num">03</span></div>
+          <div class="story-text reveal">
+            <p class="mono tag">Space robotics · dynamics</p>
+            <h3>Payload identification in orbit</h3>
+            <p>Recovering a captured payload’s mass, inertia and centre of mass in closed form, using only joint encoders and the conservation of momentum.</p>
+            <dl class="stats">
+              <div><dt class="mono">Sensors</dt><dd>Encoders only</dd></div>
+              <div><dt class="mono">Solution</dt><dd>Closed-form</dd></div>
+              <div><dt class="mono">Presented</dt><dd>iSpaRo 2026</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="story flip" id="project-grasp">
+          <div class="story-fig reveal"><img src="assets/images/gfx/grasp.svg" alt="Three soft fingers around a cylinder, each with a different measured pressure profile, and a tilt moment" width="480" height="360" loading="lazy" /><span class="num">04</span></div>
+          <div class="story-text reveal">
+            <p class="mono tag">Grasping · soft robotics</p>
+            <h3>Pressure-informed grasp stability</h3>
+            <p>A contact model that uses measured pressure across soft fingers to predict how much disturbance a grasp can resist.</p>
+            <dl class="stats">
+              <div><dt class="mono">Gripper</dt><dd>3 soft fingers</dd></div>
+              <div><dt class="mono">Sensing</dt><dd>Pressure arrays</dd></div>
+              <div><dt class="mono">Presented</dt><dd>HMDS 2027</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <div class="more-head reveal"><p class="mono label">Also</p></div>
+        <div class="minis">
+          <figure class="mini reveal"><div class="mini-img"><img src="assets/images/gfx/modeswitch.svg" alt="One motor and a servo selector switching between rotary and linear output" width="480" height="360" loading="lazy" /></div><figcaption><span class="mono tag">Actuation</span><h3>Linear–rotary mode switching</h3><span class="venue">AROB 2026</span></figcaption></figure>
+          <figure class="mini reveal"><div class="mini-img"><img src="assets/images/gfx/glove.svg" alt="A human finger with IMUs mapped in real time to a 4-DoF robotic finger" width="480" height="360" loading="lazy" /></div><figcaption><span class="mono tag">Teleoperation</span><h3>Minimalist IMU glove</h3><span class="venue">AROB 2025</span></figcaption></figure>
+          <figure class="mini reveal"><div class="mini-img"><img src="assets/images/gfx/haptic.svg" alt="A force-feedback glove exchanging motion and force with assessment games, producing a hand profile" width="480" height="360" loading="lazy" /></div><figcaption><span class="mono tag">Haptics</span><h3>Gamified hand-motor assessment</h3><span class="venue">HMDS 2027</span></figcaption></figure>
+          <figure class="mini reveal"><div class="mini-img"><img src="assets/images/gfx/tpu.svg" alt="Four steps: print TPU specimens, test, fit hyperelastic models, simulate a soft part" width="480" height="360" loading="lazy" /></div><figcaption><span class="mono tag">Soft materials</span><h3>Characterising flexible TPU</h3><span class="venue">AROB 2025</span></figcaption></figure>
         </div>
       </div>
     </section>
 
     <!-- ============ PUBLICATIONS ============ -->
-    <section id="publications" class="alt">
+    <section id="publications" class="light">
       <div class="wrap">
-        <div class="head reveal">
-          <p class="kicker">Publications</p>
-          <h2>Selected publications</h2>
+        <div class="sec-head reveal">
+          <div>
+            <p class="mono label">03 / Publications</p>
+            <h2>Papers &amp; presentations</h2>
+          </div>
+          <a class="sec-link" href="assets/cv.pdf" target="_blank" rel="noopener">Full list in CV ↗</a>
         </div>
-        <ol class="pubs reveal">
-          <li><span class="pyear">2027</span><div><p class="pt">Predicting Disturbance Resistance of a Soft Pneumatic Gripper from Measured Contact Pressure</p><p class="pa"><b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar · <i>HMDS, accepted abstract</i></p></div></li>
-          <li><span class="pyear">2027</span><div><p class="pt">A Gamified Assessment of Hand-Motor Control Using a Force-Feedback Glove</p><p class="pa">K. Meitani, <b>G. G. Nanayakkara</b>, S. Nisar · <i>HMDS, accepted abstract</i></p></div></li>
-          <li><span class="pyear">2026</span><div><p class="pt">Closed-Form Identification Framework of Captured Payload Inertia for a Free-Floating Space Manipulator</p><p class="pa"><b>G. G. Nanayakkara</b>, K. H. Joshi, S. Nisar · <i>iSpaRo</i></p></div></li>
-          <li><span class="pyear">2026</span><div><p class="pt">Design and Kinematic Analysis of a Five-Bar Closed-Chain Bipedal Leg Architecture</p><p class="pa">M. G. Chandramohan, <b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar · <i>ICCAS</i></p></div></li>
-          <li><span class="pyear">2025</span><div><p class="pt">Minimalist IMU-Based Glove for Real-Time Finger Tracking for Robot Teleoperation</p><p class="pa"><b>J. A. G. G. Nanayakkara</b>, P. Suriyasomboon, S. Nisar · <i>AROB</i></p></div></li>
-          <li><span class="pyear">2025</span><div><p class="pt">Design and Realization of a Surgical Manipulator Based on 2-DoF Remote-Center-of-Motion Planar Mechanism</p><p class="pa">A. Thapliya, M. Kirwan, <b>G. Nanayakkara</b>, A. Powell, C. Chamzas, S. Nisar · <i>AROB</i></p></div></li>
-          <li><span class="pyear">2024</span><div><p class="pt">Determining the Minimal Number of Contact Points for Stable Grasping: An Investigation Using the Grasp Matrix and Quality Indices</p><p class="pa"><b>G. Nanayakkara</b>, K. Meitani, J. Char, F. Haque, N. Ranadive, A. Majumder, S. Nisar · <i>RSJ</i></p></div></li>
+        <ol class="pubs">
+          <li class="reveal"><span class="mono pyear">2027</span><div><p class="mono ptype">Accepted abstract</p><p class="pt">Predicting Disturbance Resistance of a Soft Pneumatic Gripper from Measured Contact Pressure</p><p class="pa"><b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</p><p class="pv">HMDS 2027</p></div><img class="pthumb" src="assets/images/gfx/grasp.svg" alt="" width="480" height="360" loading="lazy" /></li>
+          <li class="reveal"><span class="mono pyear">2027</span><div><p class="mono ptype">Accepted abstract</p><p class="pt">A Gamified Assessment of Hand-Motor Control Using a Force-Feedback Glove</p><p class="pa">K. Meitani, <b>G. G. Nanayakkara</b>, S. Nisar</p><p class="pv">HMDS 2027</p></div><img class="pthumb" src="assets/images/gfx/haptic.svg" alt="" width="480" height="360" loading="lazy" /></li>
+          <li class="reveal"><span class="mono pyear">2026</span><div><p class="mono ptype">Conference paper</p><p class="pt">Closed-Form Identification Framework of Captured Payload Inertia for a Free-Floating Space Manipulator</p><p class="pa"><b>G. G. Nanayakkara</b>, K. H. Joshi, S. Nisar</p><p class="pv">International Conference on Space Robotics (iSpaRo)</p></div><img class="pthumb" src="assets/images/gfx/space.svg" alt="" width="480" height="360" loading="lazy" /></li>
+          <li class="reveal"><span class="mono pyear">2026</span><div><p class="mono ptype">Conference paper</p><p class="pt">Design and Kinematic Analysis of a Five-Bar Closed-Chain Bipedal Leg Architecture</p><p class="pa">M. G. Chandramohan, <b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</p><p class="pv">Int. Conf. on Control, Automation and Systems (ICCAS)</p></div><img class="pthumb" src="assets/images/gfx/leg.svg" alt="" width="480" height="360" loading="lazy" /></li>
+          <li class="reveal"><span class="mono pyear">2025</span><div><p class="mono ptype">Conference paper</p><p class="pt">Minimalist IMU-Based Glove for Real-Time Finger Tracking for Robot Teleoperation</p><p class="pa"><b>J. A. G. G. Nanayakkara</b>, P. Suriyasomboon, S. Nisar</p><p class="pv">Int. Symp. on Artificial Life and Robotics (AROB)</p></div><img class="pthumb" src="assets/images/gfx/glove.svg" alt="" width="480" height="360" loading="lazy" /></li>
+          <li class="reveal"><span class="mono pyear">2025</span><div><p class="mono ptype">Conference paper</p><p class="pt">Design and Realization of a Surgical Manipulator Based on 2-DoF Remote-Center-of-Motion Planar Mechanism</p><p class="pa">A. Thapliya, M. Kirwan, <b>G. Nanayakkara</b>, A. Powell, C. Chamzas, S. Nisar</p><p class="pv">Int. Symp. on Artificial Life and Robotics (AROB)</p></div><img class="pthumb" src="assets/images/gfx/rcm.svg" alt="" width="480" height="360" loading="lazy" /></li>
+          <li class="reveal"><span class="mono pyear">2024</span><div><p class="mono ptype">Conference paper</p><p class="pt">Determining the Minimal Number of Contact Points for Stable Grasping: An Investigation Using the Grasp Matrix and Quality Indices</p><p class="pa"><b>G. Nanayakkara</b>, K. Meitani, J. Char, F. Haque, N. Ranadive, A. Majumder, S. Nisar</p><p class="pv">Annual Conference of the Robotics Society of Japan (RSJ)</p></div></li>
         </ol>
-        <p class="more reveal">Full list in the <a href="assets/cv.pdf" target="_blank" rel="noopener">CV&nbsp;→</a></p>
       </div>
     </section>
 
     <!-- ============ EDUCATION ============ -->
-    <section id="education">
+    <section id="education" class="dark">
       <div class="wrap edu-grid">
         <div class="reveal">
-          <p class="kicker">Education</p>
+          <p class="mono label">04 / Education</p>
           <h2>Background</h2>
           <ul class="timeline">
-            <li><span class="when">2025 – 2027</span><p class="what">M.Eng., Mechanical &amp; Electrical Systems Engineering</p><p class="where">Kyoto University of Advanced Science</p></li>
-            <li><span class="when">2021 – 2025</span><p class="what">B.Eng., Mechanical &amp; Electrical Systems Engineering</p><p class="where">Kyoto University of Advanced Science</p></li>
-            <li><span class="when">2020 – 2021</span><p class="what">Diploma in International Relations</p><p class="where">Bandaranaike Centre for International Studies, Colombo</p></li>
-            <li><span class="when">2019 – 2020</span><p class="what">Diploma of Engineering</p><p class="where">UTS College, Colombo</p></li>
-            <li><span class="when">2013 – 2019</span><p class="what">Secondary education</p><p class="where">Gateway College, Sri Lanka</p></li>
+            <li><span class="mono when">2025 – 2027</span><p class="what">M.Eng., Mechanical &amp; Electrical Systems Engineering</p><p class="where">Kyoto University of Advanced Science</p></li>
+            <li><span class="mono when">2021 – 2025</span><p class="what">B.Eng., Mechanical &amp; Electrical Systems Engineering</p><p class="where">Kyoto University of Advanced Science</p></li>
+            <li><span class="mono when">2020 – 2021</span><p class="what">Diploma in International Relations</p><p class="where">Bandaranaike Centre for International Studies, Colombo</p></li>
+            <li><span class="mono when">2019 – 2020</span><p class="what">Diploma of Engineering</p><p class="where">UTS College, Colombo</p></li>
+            <li><span class="mono when">2013 – 2019</span><p class="what">Secondary education</p><p class="where">Gateway College, Sri Lanka</p></li>
           </ul>
         </div>
         <div class="side reveal">
-          <h3>Tools</h3>
+          <h3 class="mono">Tools</h3>
           <ul class="chips">
             <li>MATLAB</li><li>Simulink</li><li>Python</li><li>C / C++</li><li>ROS 2</li><li>MuJoCo</li><li>Unity</li>
             <li>Ansys</li><li>Fusion</li><li>3D printing</li><li>Arduino</li><li>STM32</li>
           </ul>
-          <h3>Languages</h3>
+          <h3 class="mono">Languages</h3>
           <p>Sinhala · English · Japanese · French</p>
-          <h3>Outside the lab</h3>
+          <h3 class="mono">Outside the lab</h3>
           <p>Competitive chess; represented Sri Lanka internationally.</p>
         </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section id="contact" class="alt contact">
+    <section id="contact" class="dark contact">
       <div class="wrap reveal">
-        <p class="kicker">Contact</p>
-        <h2>Let’s talk research.</h2>
-        <p class="section-lead">Open to collaborations, doctoral positions and robotics engineering roles.</p>
+        <p class="mono label">05 / Contact</p>
+        <h2>Let’s talk <em>research.</em></h2>
+        <p class="contact-note">Open to collaborations, doctoral positions and robotics engineering roles.</p>
         <a class="email" href="mailto:gajitha17@gmail.com">gajitha17@gmail.com</a>
         <ul class="social">
-          <li><a href="https://www.linkedin.com/in/gajitha-nanayakkara-58500920a" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/gajithananayakkara" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Lab</a></li>
-          <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
-          <!-- EDIT: <li><a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar</a></li> -->
+          <li><a href="https://www.linkedin.com/in/gajitha-nanayakkara-58500920a" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="https://github.com/gajithananayakkara" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Lab ↗</a></li>
+          <li><a href="assets/cv.pdf" target="_blank" rel="noopener">CV ↗</a></li>
+          <!-- EDIT: <li><a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar ↗</a></li> -->
         </ul>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="dark">
     <div class="wrap foot">
       <span>© <span id="year"></span> Gajitha Nanayakkara</span>
-      <span>Kyoto, Japan</span>
+      <span class="mono">Kyoto, Japan</span>
     </div>
   </footer>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
-    // Header hairline once the page scrolls.
+
     const header = document.querySelector(".site-header");
-    const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
-    onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
-    // Gentle fade-up as sections come into view; content stays visible without JS.
-    const items = document.querySelectorAll(".reveal");
-    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-      }, { rootMargin: "0px 0px -8% 0px" });
-      items.forEach((el, i) => { el.style.transitionDelay = (el.classList.contains("fig") ? (i % 3) * 90 : 0) + "ms"; io.observe(el); });
-    } else {
-      items.forEach((el) => el.classList.add("in"));
-    }
+    const bar = document.querySelector(".progress span");
+    const onScroll = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = "scaleX(" + (max > 0 ? scrollY / max : 0) + ")";
+      header.classList.toggle("scrolled", scrollY > 8);
+    };
+    onScroll(); addEventListener("scroll", onScroll, { passive: true });
+
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if ("IntersectionObserver" in window) {
+      // Highlight the menu item for the section in view.
+      const links = [...document.querySelectorAll(".nav-links a[href^='#']")];
+      const spy = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+        });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+      links.forEach((a) => { const s = document.querySelector(a.getAttribute("href")); if (s) spy.observe(s); });
+
+      // Gentle fade-up as content comes into view; visible without JS.
+      const items = document.querySelectorAll(".reveal");
+      if (!reduce) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+        }, { rootMargin: "0px 0px -8% 0px" });
+        items.forEach((el) => io.observe(el));
+      } else items.forEach((el) => el.classList.add("in"));
+    } else document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
   </script>
 </body>
 </html>

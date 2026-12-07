@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e1e8f3"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14284b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8873a"/></marker>
+
+</defs>
+<rect width="480" height="360" fill="#f5f8fd"/><rect width="480" height="360" fill="url(#g)"/>
+<circle cx="40" cy="40" r="1.6" fill="#9fb6dc"/><circle cx="120" cy="70" r="1.6" fill="#9fb6dc"/><circle cx="210" cy="30" r="1.6" fill="#9fb6dc"/><circle cx="300" cy="60" r="1.6" fill="#9fb6dc"/><circle cx="420" cy="40" r="1.6" fill="#9fb6dc"/><circle cx="450" cy="120" r="1.6" fill="#9fb6dc"/><circle cx="60" cy="320" r="1.6" fill="#9fb6dc"/><circle cx="400" cy="316" r="1.6" fill="#9fb6dc"/><circle cx="250" cy="330" r="1.6" fill="#9fb6dc"/><circle cx="440" cy="250" r="1.6" fill="#9fb6dc"/>
+<g transform="rotate(-12 150 200)">
+ <rect x="40" y="186" width="56" height="28" fill="#2b5cab"/><path d="M54 186v28M68 186v28M82 186v28" stroke="#f5f8fd"/>
+ <path d="M96 200h18" stroke="#14284b" stroke-width="3"/>
+ <rect x="114" y="164" width="72" height="72" rx="8" fill="#14284b"/>
+</g>
+<path d="M98 268A70 70 0 0 0 204 268" fill="none" stroke="#14284b" stroke-width="2" marker-end="url(#a)"/>
+<text x="151" y="300" font-size="17" font-style="italic" fill="#14284b" text-anchor="middle">&#969;</text>
+<path d="M182.0 178.0L262.0 128.0L334.0 150.0" fill="none" stroke="#2b5cab" stroke-width="9" stroke-linecap="round"/>
+<g fill="#fff" stroke="#14284b" stroke-width="2.5"><circle cx="182.0" cy="178.0" r="6"/><circle cx="262.0" cy="128.0" r="6"/><circle cx="334.0" cy="150.0" r="6"/></g>
+<g transform="rotate(14 380 160)"><rect x="342" y="124" width="76" height="72" rx="6" fill="#e8873a"/></g>
+<path d="M334.0 150.0L386 166" stroke="#14284b" stroke-dasharray="3 3"/>
+<circle cx="386" cy="166" r="5" fill="#fff" stroke="#14284b" stroke-width="2"/>
+<text x="348" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#5b6b85" text-anchor="start">m, I, r = ?</text><text x="36" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#5b6b85" text-anchor="start">FREE-FLOATING</text><text x="36" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#5b6b85" text-anchor="start">BASE</text>
+</svg>

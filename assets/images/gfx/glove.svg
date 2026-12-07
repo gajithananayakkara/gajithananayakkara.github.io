@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e1e8f3"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14284b"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8873a"/></marker>
+
+</defs>
+<rect width="480" height="360" fill="#f5f8fd"/><rect width="480" height="360" fill="url(#g)"/>
+
+<rect x="70" y="256" width="92" height="64" rx="18" fill="#e9eef7" stroke="#c4d0e4" stroke-width="2"/>
+<path d="M114.0 262.0L123.7 192.7L160.9 159.2L198.9 157.9" fill="none" stroke="#c4d0e4" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114.0 262.0L123.7 192.7L160.9 159.2L198.9 157.9" fill="none" stroke="#e9eef7" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="110.9" y="219.3" width="16" height="16" rx="3" fill="#2b5cab" stroke="#fff" stroke-width="2"/><rect x="134.3" y="168.0" width="16" height="16" rx="3" fill="#2b5cab" stroke="#fff" stroke-width="2"/><rect x="171.9" y="150.6" width="16" height="16" rx="3" fill="#2b5cab" stroke="#fff" stroke-width="2"/>
+<path d="M208 190h56" stroke="#e8873a" stroke-width="2.5" marker-end="url(#o)"/>
+<rect x="298" y="262" width="74" height="40" rx="6" fill="#14284b"/>
+<path d="M334.0 262.0L343.7 192.7L380.9 159.2L418.9 157.9" fill="none" stroke="#14284b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#e8873a" stroke="#fff" stroke-width="2"><circle cx="334.0" cy="262.0" r="6.5"/><circle cx="343.7" cy="192.7" r="6.5"/><circle cx="380.9" cy="159.2" r="6.5"/></g>
+<text x="116" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#5b6b85" text-anchor="middle">IMU GLOVE</text><text x="336" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#5b6b85" text-anchor="middle">4-DOF FINGER</text><text x="236" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1" fill="#e8873a" text-anchor="middle">REAL TIME</text>
+</svg>
