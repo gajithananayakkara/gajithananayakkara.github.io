@@ -145,7 +145,9 @@ section { padding: 100px 0; }
 }
 .when { font: 600 12px var(--heading); letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
 .what { font: 700 18px var(--heading); letter-spacing: -0.01em; margin-top: 2px; }
-.where { color: var(--text-light-2); font-size: 15px; }
+.where { color: var(--text-light); font-size: 15px; margin-top: 2px; }
+.detail { color: var(--text-light-2); font-size: 14px; margin-top: 2px; }
+.place { color: var(--text-light-3); font-size: 13px; margin-top: 2px; }
 .skills { background: var(--card-dark); border: 1px solid #262626; border-radius: 16px; padding: 30px; }
 .skills h3 { font-size: 14px; letter-spacing: 0.04em; color: var(--text-light); margin-bottom: 12px; }
 .skills h3:not(:first-child) { margin-top: 24px; }
