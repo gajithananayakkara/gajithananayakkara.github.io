@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 30 376 262" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3a68"/></marker>
+  </defs>
+  <rect width="400" height="300" fill="#fff"/>
+  <!-- glove -->
+  <g transform="translate(40 52)">
+    <rect x="-14" y="-14" width="104" height="132" rx="14" fill="#f1f5fb"/>
+    <g fill="#1b2433">
+      <rect x="10" y="40" width="50" height="52" rx="12"/>
+      <rect x="10" y="4" width="11" height="44" rx="5.5"/><rect x="23" y="-2" width="11" height="50" rx="5.5"/>
+      <rect x="36" y="0" width="11" height="48" rx="5.5"/><rect x="49" y="10" width="11" height="40" rx="5.5"/>
+      <rect x="54" y="52" width="11" height="30" rx="5.5" transform="rotate(-38 59 67)"/>
+    </g>
+    <g fill="#e8873a"><circle cx="15.5" cy="9" r="3.2"/><circle cx="28.5" cy="3" r="3.2"/><circle cx="41.5" cy="5" r="3.2"/><circle cx="54.5" cy="15" r="3.2"/></g>
+    <text x="38" y="112" font-size="10.5" font-weight="700" fill="#1f3a68" text-anchor="middle">Force-feedback</text>
+  </g>
+  <text x="78" y="179" font-size="10.5" font-weight="700" fill="#1f3a68" text-anchor="middle">glove</text>
+  <!-- arrows glove <-> game -->
+  <path d="M140 92h62" stroke="#1f3a68" stroke-width="1.6" marker-end="url(#a)"/>
+  <path d="M140 116h62" stroke="#e8873a" stroke-width="1.6" marker-start="url(#a)"/>
+  <text x="171" y="85" font-size="8.5" fill="#64748b" text-anchor="middle">finger motion</text>
+  <text x="171" y="130" font-size="8.5" fill="#e8873a" text-anchor="middle">resistive force</text>
+  <!-- game screen -->
+  <g transform="translate(212 52)">
+    <rect x="0" y="0" width="140" height="96" rx="8" fill="#1b2433"/>
+    <rect x="62" y="96" width="16" height="12" fill="#94a3b8"/><rect x="44" y="106" width="52" height="5" rx="2" fill="#94a3b8"/>
+    <path d="M16 70C36 30 56 72 76 44S112 20 126 34" fill="none" stroke="#7aa2e3" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <path d="M110 22l3.1 6.3 7 1-5 4.9 1.2 6.9-6.3-3.3-6.3 3.3 1.2-6.9-5-4.9 7-1z" fill="#f2c14e"/>
+    <circle cx="76" cy="44" r="5" fill="#e8873a"/>
+  </g>
+  <text x="282" y="179" font-size="10.5" font-weight="700" fill="#1f3a68" text-anchor="middle">Three assessment games</text>
+  <!-- down to profile -->
+  <path d="M282 188v20" stroke="#1f3a68" stroke-width="1.6" marker-end="url(#a)"/>
+  <g transform="translate(150 214)">
+    <rect x="0" y="0" width="210" height="70" rx="10" fill="#f1f5fb"/>
+    <text x="14" y="20" font-size="10.5" font-weight="700" fill="#1f3a68">Hand profile</text>
+    <g font-size="8.5" fill="#64748b">
+      <text x="14" y="38">Precision</text><text x="14" y="51">Independence</text><text x="14" y="64">Force steadiness</text>
+    </g>
+    <rect x="100" y="31" width="84" height="7" rx="3.5" fill="#dfe5ef"/><rect x="100" y="31" width="66" height="7" rx="3.5" fill="#2b5cab"/>
+    <rect x="100" y="44" width="84" height="7" rx="3.5" fill="#dfe5ef"/><rect x="100" y="44" width="54" height="7" rx="3.5" fill="#2b5cab"/>
+    <rect x="100" y="57" width="84" height="7" rx="3.5" fill="#dfe5ef"/><rect x="100" y="57" width="72" height="7" rx="3.5" fill="#2b5cab"/>
+  </g>
+  <text x="20" y="250" font-size="9" fill="#64748b">Play with the gloved</text>
+  <text x="20" y="263" font-size="9" fill="#64748b">hand, get a measurable</text>
+  <text x="20" y="276" font-size="9" fill="#64748b">profile of motor control.</text>
+</svg>

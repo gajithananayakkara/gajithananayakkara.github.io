@@ -73,7 +73,8 @@ section.alt { background: var(--bg-2); border-top: 1px solid var(--line); border
   background: radial-gradient(ellipse 55% 55% at 78% 45%, rgba(64, 110, 190, 0.16), transparent 70%); }
 .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 72px; align-items: center; }
 .hero h1 { font-size: clamp(42px, 6vw, 68px); font-weight: 700; letter-spacing: -0.04em; }
-.lead { color: var(--text-2); font-size: 18px; max-width: 470px; margin-top: 24px; }
+.role { font: 500 clamp(20px, 2.2vw, 24px) var(--heading); letter-spacing: -0.02em; color: var(--accent); margin-top: 12px; }
+.lead { color: var(--text-2); font-size: 18px; max-width: 490px; margin-top: 20px; }
 .lead a { color: var(--text); border-bottom: 1px solid rgba(122, 162, 227, 0.45); transition: color .3s, border-color .3s; }
 .lead a:hover { color: var(--accent); border-color: var(--accent); }
 .topics { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 30px 0 38px; }
@@ -85,6 +86,15 @@ section.alt { background: var(--bg-2); border-top: 1px solid var(--line); border
   transition: transform 1.2s var(--ease);
 }
 .hero-photo:hover img { transform: scale(1.03); }
+
+/* ---------- Capabilities ---------- */
+.caps { display: grid; grid-template-columns: repeat(4, 1fr); list-style: none; margin-bottom: 72px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.caps li { padding: 28px 24px 28px 0; }
+.caps li + li { padding-left: 24px; border-left: 1px solid var(--line); }
+.caps svg { width: 30px; height: 30px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 14px; transition: transform .6s var(--ease); }
+.caps li:hover svg { transform: translateY(-3px); }
+.caps h3 { font-size: 15.5px; }
+.caps p { color: var(--text-3); font-size: 14px; margin-top: 2px; }
 
 /* ---------- Research figures ---------- */
 .figs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
@@ -163,6 +173,9 @@ section.alt { background: var(--bg-2); border-top: 1px solid var(--line); border
   .hero-photo img { aspect-ratio: 4 / 3; object-position: 60% 20%; }
   .figs { grid-template-columns: 1fr 1fr; gap: 22px; }
   .side { padding-top: 0; }
+  .caps { grid-template-columns: 1fr 1fr; }
+  .caps li:nth-child(3) { padding-left: 0; border-left: 0; }
+  .caps li:nth-child(n+3) { border-top: 1px solid var(--line); }
   .hide-sm { display: none; }
 }
 @media (max-width: 560px) {
