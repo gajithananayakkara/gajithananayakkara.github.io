@@ -1,42 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121b2e"/><stop offset="1" stop-color="#0a0e17"/></linearGradient>
-<radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#2b5cab" stop-opacity=".28"/><stop offset="1" stop-color="#2b5cab" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#7aa2e3" opacity=".10"/></pattern>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8db3ef"/><stop offset=".5" stop-color="#4d7fd0"/><stop offset="1" stop-color="#2b5cab"/></linearGradient>
-<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9eef7"/><stop offset="1" stop-color="#9fb0cc"/></linearGradient>
-<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26344f"/><stop offset="1" stop-color="#172036"/></linearGradient>
-<linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8873a"/></linearGradient>
-<linearGradient id="heat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a6dc0"/><stop offset=".45" stop-color="#5fc1d2"/><stop offset=".75" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8573a"/></linearGradient>
-<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
-<marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#7aa2e3"/></marker>
-<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f2a65a"/></marker>
-</defs>
-<rect width="800" height="500" fill="url(#bg)"/>
-<rect width="800" height="500" fill="url(#dots)"/>
-<ellipse cx="400" cy="230" rx="380" ry="260" fill="url(#halo)"/>
-
-<defs><clipPath id="dg"><path d="M0 0h44v54q0 12-12 20v92q12 8 12 20v54H0v-54q0-12 12-20V94Q0 86 0 74z"/></clipPath></defs>
-<g transform="translate(108 130)" filter="url(#shadow)">
- <path d="M0 0h44v54q0 12-12 20v92q12 8 12 20v54H0v-54q0-12 12-20V94Q0 86 0 74z" fill="url(#dark)" stroke="#3b4c6e" stroke-width="2"/>
- <g clip-path="url(#dg)" stroke="#7aa2e3" stroke-opacity=".55" stroke-width="2"><path d="M6 0v240M13 0v240M20 0v240M27 0v240M34 0v240M41 0v240"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#14284b"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#e8873a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#2f62b5"/></marker>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" stroke="#97a3b6" stroke-width="1.4"/></pattern>
+</defs><rect width="800" height="500" fill="#ffffff"/>
+<g transform="translate(108 132)">
+ <clipPath id="dg"><path d="M0 0h44v54q0 12-12 20v92q12 8 12 20v54H0v-54q0-12 12-20V94Q0 86 0 74z"/></clipPath>
+ <path d="M0 0h44v54q0 12-12 20v92q12 8 12 20v54H0v-54q0-12 12-20V94Q0 86 0 74z" fill="#eef2f8"/>
+ <path d="M6 0v240M13 0v240M20 0v240M27 0v240M34 0v240M41 0v240" stroke="#8fb0e3" stroke-width="2" clip-path="url(#dg)"/>
+ <path d="M0 0h44v54q0 12-12 20v92q12 8 12 20v54H0v-54q0-12 12-20V94Q0 86 0 74z" fill="none" stroke="#14284b" stroke-width="2.5"/>
 </g>
-<path d="M130 112v-44" stroke="#f2a65a" stroke-width="4" marker-end="url(#aa)"/>
-<path d="M130 388v44" stroke="#f2a65a" stroke-width="4" marker-end="url(#aa)"/>
-<path d="M226 250h52" stroke="#3b4c6e" stroke-width="3" marker-end="url(#ab)"/>
-<g transform="translate(300 140)">
- <rect x="0" y="0" width="210" height="220" rx="18" fill="url(#dark)" stroke="#3b4c6e" stroke-width="2" filter="url(#shadow)"/>
- <path d="M30 186V30M30 186H186" stroke="#5b6b85" stroke-width="2.5" stroke-linecap="round"/>
- <path d="M32 184C70 110 120 72 184 52" fill="none" stroke="#7aa2e3" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
- <path d="M32 184C70 130 120 104 184 90" fill="none" stroke="#f2a65a" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+<path d="M130 120v-46" stroke="#e8873a" stroke-width="3" marker-end="url(#aa)"/>
+<path d="M130 384v46" stroke="#e8873a" stroke-width="3" marker-end="url(#aa)"/>
+<path d="M222 250h52" stroke="#97a3b6" stroke-width="2.5" marker-end="url(#an)"/>
+<g transform="translate(296 140)">
+ <rect x="0" y="0" width="214" height="220" rx="12" fill="#fff" stroke="#dde5f1" stroke-width="2"/>
+ <path d="M30 188V28M30 188H192" stroke="#14284b" stroke-width="2.2" stroke-linecap="round"/>
+ <path d="M32 186C70 112 120 74 188 54" fill="none" stroke="#2f62b5" stroke-width="3" stroke-linecap="round"/>
+ <path d="M32 186C70 132 120 106 188 92" fill="none" stroke="#e8873a" stroke-width="3" stroke-linecap="round"/>
+ <circle cx="62" cy="136" r="4" fill="#fff" stroke="#2f62b5" stroke-width="2"/><circle cx="100" cy="98" r="4" fill="#fff" stroke="#2f62b5" stroke-width="2"/><circle cx="144" cy="72" r="4" fill="#fff" stroke="#2f62b5" stroke-width="2"/>
+ <circle cx="62" cy="150" r="4" fill="#fff" stroke="#e8873a" stroke-width="2"/><circle cx="100" cy="122" r="4" fill="#fff" stroke="#e8873a" stroke-width="2"/><circle cx="144" cy="104" r="4" fill="#fff" stroke="#e8873a" stroke-width="2"/>
 </g>
-<path d="M532 250h52" stroke="#3b4c6e" stroke-width="3" marker-end="url(#ab)"/>
-<g transform="translate(604 108)" filter="url(#shadow)">
- <rect x="0" y="0" width="84" height="30" rx="8" fill="url(#steel)"/>
- <path d="M10 30 C10 150 50 236 152 270 L170 236 C92 206 62 136 62 30Z" fill="url(#heat)"/>
- <path d="M14 76h48M18 122l48-4M30 166l48-12M52 204l46-22M86 236l40-28" stroke="#0d1320" stroke-opacity=".3" stroke-width="2"/>
+<path d="M530 250h52" stroke="#97a3b6" stroke-width="2.5" marker-end="url(#an)"/>
+<linearGradient id="fea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a6dc0"/><stop offset=".45" stroke-color="#5fc1d2" stop-color="#5fc1d2"/><stop offset=".75" stop-color="#f6c48f"/><stop offset="1" stop-color="#d9542f"/></linearGradient>
+<g transform="translate(604 110)">
+ <rect x="0" y="0" width="84" height="28" rx="4" fill="#dde5f1" stroke="#14284b" stroke-width="2.5"/>
+ <path d="M10 28 C10 148 50 234 150 268 L168 234 C92 204 62 134 62 28Z" fill="url(#fea)" stroke="#14284b" stroke-width="2"/>
+ <path d="M12 72h50M16 118l50-4M28 162l50-12M50 200l46-22M84 232l40-28" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>
 </g>
-<text x="130" y="470" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#8a97ad" text-anchor="middle">PRINT &amp; TEST</text><text x="405" y="470" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#8a97ad" text-anchor="middle">FIT MODEL</text><text x="670" y="470" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#8a97ad" text-anchor="middle">SIMULATE</text>
-</svg>
+<text x="130" y="470" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#7b8799" text-anchor="middle">PRINT &amp; TEST</text><text x="403" y="470" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#7b8799" text-anchor="middle">FIT MODELS</text><text x="668" y="470" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#7b8799" text-anchor="middle">SIMULATE</text></svg>

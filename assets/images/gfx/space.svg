@@ -1,41 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121b2e"/><stop offset="1" stop-color="#0a0e17"/></linearGradient>
-<radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#2b5cab" stop-opacity=".28"/><stop offset="1" stop-color="#2b5cab" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#7aa2e3" opacity=".10"/></pattern>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8db3ef"/><stop offset=".5" stop-color="#4d7fd0"/><stop offset="1" stop-color="#2b5cab"/></linearGradient>
-<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9eef7"/><stop offset="1" stop-color="#9fb0cc"/></linearGradient>
-<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26344f"/><stop offset="1" stop-color="#172036"/></linearGradient>
-<linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8873a"/></linearGradient>
-<linearGradient id="heat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a6dc0"/><stop offset=".45" stop-color="#5fc1d2"/><stop offset=".75" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8573a"/></linearGradient>
-<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
-<marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#7aa2e3"/></marker>
-<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f2a65a"/></marker>
-</defs>
-<rect width="800" height="500" fill="url(#bg)"/>
-<rect width="800" height="500" fill="url(#dots)"/>
-<ellipse cx="430" cy="200" rx="380" ry="260" fill="url(#halo)"/>
-<circle cx="60" cy="50" r="1.6" fill="#dbe6f7" opacity="0.7"/><circle cx="150" cy="120" r="1.1" fill="#dbe6f7" opacity="0.5"/><circle cx="260" cy="40" r="1.4" fill="#dbe6f7" opacity="0.6"/><circle cx="520" cy="60" r="1.2" fill="#dbe6f7" opacity="0.5"/><circle cx="700" cy="90" r="1.7" fill="#dbe6f7" opacity="0.7"/><circle cx="740" cy="210" r="1.1" fill="#dbe6f7" opacity="0.4"/><circle cx="90" cy="250" r="1.2" fill="#dbe6f7" opacity="0.5"/><circle cx="640" cy="30" r="1.0" fill="#dbe6f7" opacity="0.4"/><circle cx="360" cy="180" r="1.0" fill="#dbe6f7" opacity="0.35"/><circle cx="610" cy="260" r="1.3" fill="#dbe6f7" opacity="0.5"/>
-<circle cx="400" cy="1230" r="830" fill="#1d3a6e"/>
-<circle cx="400" cy="1230" r="830" fill="none" stroke="#7aa2e3" stroke-opacity=".5" stroke-width="3" filter="url(#glow)"/>
-<circle cx="400" cy="1236" r="830" fill="#0f2246"/>
-<g transform="rotate(-10 250 230)" filter="url(#shadow)">
- <rect x="52" y="206" width="134" height="48" rx="4" fill="url(#blue)"/>
- <path d="M86 206v48M119 206v48M152 206v48M52 230h134" stroke="#0d1320" stroke-opacity=".55" stroke-width="2"/>
- <path d="M186 230h22" stroke="#9fb0cc" stroke-width="5"/>
- <rect x="208" y="176" width="108" height="108" rx="16" fill="url(#dark)" stroke="#3b4c6e" stroke-width="2"/>
- <rect x="226" y="194" width="72" height="12" rx="6" fill="#7aa2e3" opacity=".4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#14284b"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#e8873a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#2f62b5"/></marker>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" stroke="#97a3b6" stroke-width="1.4"/></pattern>
+
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1526"/><stop offset="1" stop-color="#0a0e17"/></linearGradient></defs><rect width="800" height="500" fill="url(#sky)"/><circle cx="60" cy="50" r="1.4" fill="#dbe6f7" opacity="0.7"/><circle cx="150" cy="118" r="1" fill="#dbe6f7" opacity="0.5"/><circle cx="262" cy="40" r="1.3" fill="#dbe6f7" opacity="0.6"/><circle cx="520" cy="64" r="1.1" fill="#dbe6f7" opacity="0.5"/><circle cx="700" cy="92" r="1.5" fill="#dbe6f7" opacity="0.7"/><circle cx="744" cy="210" r="1" fill="#dbe6f7" opacity="0.4"/><circle cx="92" cy="250" r="1.1" fill="#dbe6f7" opacity="0.5"/><circle cx="640" cy="30" r="1" fill="#dbe6f7" opacity="0.4"/><circle cx="360" cy="176" r="1" fill="#dbe6f7" opacity="0.35"/><circle cx="612" cy="268" r="1.2" fill="#dbe6f7" opacity="0.5"/><circle cx="470" cy="26" r="1" fill="#dbe6f7" opacity="0.4"/>
+<circle cx="400" cy="1240" r="830" fill="#12284f"/>
+<circle cx="400" cy="1240" r="830" fill="none" stroke="#7aa2e3" stroke-opacity=".55" stroke-width="2"/>
+<g transform="rotate(-10 250 230)">
+ <rect x="52" y="208" width="134" height="44" fill="#2f62b5" stroke="#8fb0e3" stroke-width="1.5"/>
+ <path d="M86 208v44M119 208v44M152 208v44M52 230h134" stroke="#8fb0e3" stroke-opacity=".7" stroke-width="1.2"/>
+ <path d="M186 230h22" stroke="#b9c6dc" stroke-width="4"/>
+ <rect x="208" y="178" width="104" height="104" rx="10" fill="#1d2a44" stroke="#b9c6dc" stroke-width="2"/>
+ <rect x="226" y="196" width="68" height="10" rx="5" fill="#7aa2e3" opacity=".55"/>
 </g>
-<path d="M188 330 A92 46 0 0 0 340 318" fill="none" stroke="#7aa2e3" stroke-width="3" stroke-opacity=".8" marker-end="url(#ab)"/>
-<g filter="url(#shadow)"><path d="M318.0 206.0 L420.0 132.0" stroke="url(#blue)" stroke-width="16" stroke-linecap="round"/><path d="M420.0 132.0 L532.0 168.0" stroke="url(#blue)" stroke-width="16" stroke-linecap="round"/><circle cx="318.0" cy="206.0" r="10" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/><circle cx="420.0" cy="132.0" r="10" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/><circle cx="532.0" cy="168.0" r="10" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/></g>
-<g filter="url(#shadow)">
- <path d="M558 176 L608 150 L658 176 L608 202Z" fill="#ffd49e"/>
- <path d="M558 176 L608 202 L608 262 L558 236Z" fill="#f2a65a"/>
- <path d="M658 176 L608 202 L608 262 L658 236Z" fill="#d9772f"/>
-</g>
-<circle cx="608" cy="208" r="22" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="4 5"/>
-<circle cx="608" cy="208" r="4" fill="#fff"/>
-<text x="608" y="312" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#8a97ad" text-anchor="middle">UNKNOWN PAYLOAD</text>
-</svg>
+<path d="M188 334 A92 46 0 0 0 340 322" fill="none" stroke="#b9c6dc" stroke-width="2.2" marker-end="url(#ab)"/>
+<path d="M318.0 206.0 L420.0 134.0" stroke="#4d7fd0" stroke-width="14" stroke-linecap="round"/><path d="M420.0 134.0 L532.0 170.0" stroke="#4d7fd0" stroke-width="14" stroke-linecap="round"/>
+<circle cx="318.0" cy="206.0" r="8" fill="#0d1526" stroke="#dbe6f7" stroke-width="3"/><circle cx="420.0" cy="134.0" r="8" fill="#0d1526" stroke="#dbe6f7" stroke-width="3"/><circle cx="532.0" cy="170.0" r="8" fill="#0d1526" stroke="#dbe6f7" stroke-width="3"/>
+<path d="M558 176 L606 152 L654 176 L606 200Z" fill="#f6c48f"/>
+<path d="M558 176 L606 200 L606 258 L558 234Z" fill="#e8873a"/>
+<path d="M654 176 L606 200 L606 258 L654 234Z" fill="#c96f2a"/>
+<circle cx="606" cy="206" r="20" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.8" stroke-dasharray="4 5"/>
+<circle cx="606" cy="206" r="3.5" fill="#fff"/>
+<text x="606" y="308" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#9fb0cc" text-anchor="middle">UNKNOWN PAYLOAD</text></svg>

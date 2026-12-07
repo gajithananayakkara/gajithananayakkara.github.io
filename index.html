@@ -68,39 +68,98 @@
           <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26h20M9 26V14h14v12M12 14V8h8v6"/><path d="M14 20h4"/></svg><h3>Prototyping</h3><p>3D printing, fabrication, testing</p></li>
         </ul>
 
-        <div class="figs">
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/rcm.svg" alt="A parallelogram linkage holding a surgical tool that pivots about a fixed point at the body wall" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Medical robotics · with WPI</span><h3>Surgical RCM manipulator</h3><p class="key">2-DoF remote centre of motion · 35° pitch and yaw</p><span class="venue">AROB 2025</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/leg.svg" alt="A five-bar closed-chain robot leg with its adjustable link highlighted above a foot trajectory" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Legged robots</span><h3>Five-bar bipedal leg</h3><p class="key">Closed-chain leg · adjustable link · serial-leg versatility</p><span class="venue">RSJ 2025 · ICCAS 2026</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/modeswitch.svg" alt="One motor and a selector switching between a rotary output and a linear lead screw" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Actuation</span><h3>Linear–rotary mode switching</h3><p class="key">One motor, two modes · switches in 0.34–0.65 s</p><span class="venue">AROB 2026</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/space.svg" alt="A free-floating spacecraft arm holding a captured payload of unknown mass and inertia" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Space robotics</span><h3>Payload identification in orbit</h3><p class="key">Closed-form · joint encoders only · no force sensor</p><span class="venue">iSpaRo 2026</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/glove.svg" alt="A glove with inertial sensors streaming finger motion to a robotic finger" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Teleoperation</span><h3>Minimalist IMU glove</h3><p class="key">Inertial finger tracking · 4-DoF robotic finger · real time</p><span class="venue">AROB 2025</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/haptic.svg" alt="A force-feedback glove exchanging motion and force with an assessment game that produces a hand profile" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Haptics</span><h3>Gamified hand-motor assessment</h3><p class="key">Force-feedback glove · three games · hand profile</p><span class="venue">HMDS 2027</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/tpu.svg" alt="Three steps: a printed TPU specimen under tension, fitted stress–strain curves and a simulated soft finger" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Soft materials</span><h3>Characterising flexible TPU</h3><p class="key">60A and 70A TPU · hyperelastic fits · FEA</p><span class="venue">AROB 2025</span></figcaption>
-          </figure>
-          <figure class="fig reveal">
-            <div class="fig-img"><img src="assets/images/gfx/grasp.svg" alt="Three soft fingers holding a cylinder, each with a different measured pressure profile, and a tilt moment" width="800" height="500" loading="lazy" /></div>
-            <figcaption><span class="tag">Grasping</span><h3>Pressure-informed grasp stability</h3><p class="key">Three soft fingers · measured pressure · tilt resistance</p><span class="venue">HMDS 2027</span></figcaption>
-          </figure>
+        <div class="gallery reveal" role="region" aria-roledescription="carousel" aria-label="Research projects" tabindex="0">
+          <div class="g-viewport">
+            <ul class="g-track">
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="1 of 9">
+              <div class="g-img"><img src="assets/images/gfx/periodic.svg" alt="A grid of grasp elements grouped by contact structure, with one selected for a given object and task" width="800" height="500" /></div>
+              <div class="g-text">
+                <span class="tag">Master's thesis</span>
+                <h3>Towards a “Periodic Table” of Robotic Grasping</h3>
+                <p>A capability-based framework that groups grasps by their contact structure and selects the best one for a given object and task, as an interpretable alternative to black-box learning. Modelled and tested in simulation on three structurally different robot hands.</p>
+                <span class="g-venue">M.Eng. thesis · in progress</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="2 of 9">
+              <div class="g-img"><img src="assets/images/gfx/grasp.svg" alt="Three soft fingers holding a cylinder, each with a different measured pressure profile, and a tilt moment" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Soft grasping</span>
+                <h3>Pressure-Informed Grasp Stability for Soft Grippers</h3>
+                <p>Predicting how much disturbance a three-finger soft pneumatic gripper can resist before slipping, using measured contact pressure and shear in a distributed-contact model.</p>
+                <span class="g-venue">HMDS 2027</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="3 of 9">
+              <div class="g-img"><img src="assets/images/gfx/haptic.svg" alt="A force-feedback glove exchanging motion and force with an assessment game that produces a hand profile" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Haptics</span>
+                <h3>Haptic Interfaces for Teleoperation and Hand Assessment</h3>
+                <p>A Unity-based gamified assessment that uses a force-feedback glove to measure finger precision, finger independence and force steadiness, so the same glove can assess and train the hand.</p>
+                <span class="g-venue">HMDS 2027</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="4 of 9">
+              <div class="g-img dark-img"><img src="assets/images/gfx/space.svg" alt="A free-floating spacecraft arm holding a captured payload of unknown mass and inertia" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Space robotics</span>
+                <h3>Payload Identification for Free-Floating Space Manipulators</h3>
+                <p>A closed-form, non-iterative method that identifies a captured payload’s mass, moment of inertia and centre-of-mass offset using only joint encoders and a gyroscope, validated in nonlinear simulation.</p>
+                <span class="g-venue">iSpaRo 2026</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="5 of 9">
+              <div class="g-img"><img src="assets/images/gfx/leg.svg" alt="A five-bar closed-chain robot leg with its adjustable link highlighted above a foot trajectory" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Legged robots</span>
+                <h3>Five-Bar Closed-Chain Bipedal Leg</h3>
+                <p>A leg that holds a straight stance without kinematic singularities, analysed with closed-form Jacobians and Euler–Lagrange dynamics, with a 3D-printed actuator that switches between rotary and linear modes.</p>
+                <span class="g-venue">RSJ 2025 · AROB 2026 · ICCAS 2026</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="6 of 9">
+              <div class="g-img"><img src="assets/images/gfx/rcm.svg" alt="A parallelogram linkage holding a surgical tool that pivots about a fixed point at the body wall" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Medical robotics</span>
+                <h3>Surgical Manipulator with a 2-DoF Remote-Centre-of-Motion Mechanism</h3>
+                <p>An international collaboration with Worcester Polytechnic Institute: a manipulator teleoperated through ROS 2 and a haptic controller, reaching 35° in pitch and yaw and ±80 mm in translation.</p>
+                <span class="g-venue">AROB 2025</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="7 of 9">
+              <div class="g-img"><img src="assets/images/gfx/glove.svg" alt="A glove with inertial sensors streaming finger motion to a 4-DoF robotic finger" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Teleoperation</span>
+                <h3>Minimalist IMU-Based Teleoperation Glove</h3>
+                <p>A glove that tracks finger motion with IMUs and drives a 4-DoF robotic finger through Denavit–Hartenberg inverse kinematics, without camera-based tracking.</p>
+                <span class="g-venue">AROB 2025</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="8 of 9">
+              <div class="g-img"><img src="assets/images/gfx/tpu.svg" alt="Three steps: a printed TPU specimen under tension, fitted stress–strain curves and a simulated soft finger" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Soft materials</span>
+                <h3>Hyperelastic Models for Soft 3D-Printable TPU</h3>
+                <p>Characterising the softest commercial TPU filaments, 60A and 70A, through tensile testing, and fitting hyperelastic models for finite element analysis of soft robotic parts.</p>
+                <span class="g-venue">AROB 2025</span>
+              </div>
+            </li>
+            <li class="g-slide" role="group" aria-roledescription="slide" aria-label="9 of 9">
+              <div class="g-img"><img src="assets/images/gfx/minimal.svg" alt="An object held at three contact points with friction cones, and its wrench space" width="800" height="500" loading="lazy" /></div>
+              <div class="g-text">
+                <span class="tag">Bachelor's thesis</span>
+                <h3>Minimal-Contact Grasp Stability</h3>
+                <p>Determining the minimum number of contact points, fingers and link lengths needed for a stable grasp of 2D and 3D objects, using the grasp matrix and five grasp-quality metrics.</p>
+                <span class="g-venue">RSJ 2024</span>
+              </div>
+            </li>
+            </ul>
+          </div>
+          <div class="g-controls">
+            <button type="button" class="g-btn g-prev" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <p class="g-count" aria-live="polite"><span class="g-now">01</span> / 09</p>
+            <div class="g-dots"><button type="button" class="g-dot" aria-label="Show project 1"></button><button type="button" class="g-dot" aria-label="Show project 2"></button><button type="button" class="g-dot" aria-label="Show project 3"></button><button type="button" class="g-dot" aria-label="Show project 4"></button><button type="button" class="g-dot" aria-label="Show project 5"></button><button type="button" class="g-dot" aria-label="Show project 6"></button><button type="button" class="g-dot" aria-label="Show project 7"></button><button type="button" class="g-dot" aria-label="Show project 8"></button><button type="button" class="g-dot" aria-label="Show project 9"></button></div>
+            <button type="button" class="g-btn g-next" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
         </div>
       </div>
     </section>
@@ -194,6 +253,37 @@
     } else {
       items.forEach((el) => el.classList.add("in"));
     }
+    // Project gallery: arrows, dots, keyboard and swipe; wraps around.
+    (function () {
+      const g = document.querySelector(".gallery");
+      if (!g) return;
+      const track = g.querySelector(".g-track"), slides = [...g.querySelectorAll(".g-slide")];
+      const dots = [...g.querySelectorAll(".g-dot")], now = g.querySelector(".g-now");
+      let i = 0;
+      const show = (n) => {
+        i = (n + slides.length) % slides.length;
+        track.style.transform = "translateX(" + (-100 * i) + "%)";
+        slides.forEach((s, k) => { s.setAttribute("aria-hidden", k !== i); s.inert = k !== i; });
+        dots.forEach((d, k) => d.setAttribute("aria-current", k === i));
+        now.textContent = String(i + 1).padStart(2, "0");
+      };
+      g.querySelector(".g-prev").addEventListener("click", () => show(i - 1));
+      g.querySelector(".g-next").addEventListener("click", () => show(i + 1));
+      dots.forEach((d, k) => d.addEventListener("click", () => show(k)));
+      g.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") { e.preventDefault(); show(i - 1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); show(i + 1); }
+      });
+      let x0 = null;
+      track.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+      track.addEventListener("touchend", (e) => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 40) show(dx < 0 ? i + 1 : i - 1);
+      });
+      g.classList.add("ready");
+      show(0);
+    })();
   </script>
 </body>
 </html>

@@ -1,33 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121b2e"/><stop offset="1" stop-color="#0a0e17"/></linearGradient>
-<radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#2b5cab" stop-opacity=".28"/><stop offset="1" stop-color="#2b5cab" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#7aa2e3" opacity=".10"/></pattern>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8db3ef"/><stop offset=".5" stop-color="#4d7fd0"/><stop offset="1" stop-color="#2b5cab"/></linearGradient>
-<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9eef7"/><stop offset="1" stop-color="#9fb0cc"/></linearGradient>
-<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26344f"/><stop offset="1" stop-color="#172036"/></linearGradient>
-<linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8873a"/></linearGradient>
-<linearGradient id="heat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a6dc0"/><stop offset=".45" stop-color="#5fc1d2"/><stop offset=".75" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8573a"/></linearGradient>
-<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
-<marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#7aa2e3"/></marker>
-<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f2a65a"/></marker>
-</defs>
-<rect width="800" height="500" fill="url(#bg)"/>
-<rect width="800" height="500" fill="url(#dots)"/>
-<ellipse cx="400" cy="230" rx="380" ry="260" fill="url(#halo)"/>
-
-<path d="M150 430H650" stroke="#3b4c6e" stroke-width="2.5"/>
-<path d="M150 430H650" stroke="#7aa2e3" stroke-opacity=".15" stroke-width="16" filter="url(#soft)"/>
-<path d="M300 424 C340 360 480 360 520 424 Z" fill="#7aa2e3" fill-opacity=".05" stroke="#7aa2e3" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round" filter="url(#glow)"/>
-<g filter="url(#shadow)">
- <rect x="326" y="58" width="152" height="70" rx="18" fill="url(#dark)" stroke="#3b4c6e" stroke-width="2"/>
- <rect x="346" y="78" width="112" height="6" rx="3" fill="#7aa2e3" opacity=".35"/>
- <path d="M432.0 122.0 L520.0 250.0" stroke="url(#blue)" stroke-width="18" stroke-linecap="round"/><path d="M520.0 250.0 L410.0 384.0" stroke="url(#blue)" stroke-width="18" stroke-linecap="round"/><path d="M372.0 122.0 L298.0 236.0" stroke="url(#blue)" stroke-width="18" stroke-linecap="round"/>
- <path d="M298.0 236.0 L359.6 317.4" stroke="url(#amber)" stroke-width="26" stroke-linecap="round"/>
- <path d="M359.6 317.4 L410.0 384.0" stroke="url(#amber)" stroke-width="12" stroke-linecap="round" filter="url(#glow)"/>
- <circle cx="372.0" cy="122.0" r="11" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/><circle cx="432.0" cy="122.0" r="11" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/><circle cx="520.0" cy="250.0" r="11" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/><circle cx="298.0" cy="236.0" r="11" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/><circle cx="410.0" cy="384.0" r="13" fill="#0d1320" stroke="url(#steel)" stroke-width="4"/>
-</g>
-<text x="196" y="300" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#8a97ad" text-anchor="middle">ADJUSTABLE LINK</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><defs>
+<marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#14284b"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#e8873a"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.5L9 5L0 8.5z" fill="#2f62b5"/></marker>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" stroke="#97a3b6" stroke-width="1.4"/></pattern>
+</defs><rect width="800" height="500" fill="#ffffff"/>
+<rect x="170" y="426" width="460" height="14" fill="url(#hatch)"/><path d="M170 426H630" stroke="#14284b" stroke-width="2.5"/>
+<path d="M298 418 C338 356 478 356 518 418 Z" fill="none" stroke="#2f62b5" stroke-width="2" stroke-dasharray="6 7"/>
+<rect x="324" y="56" width="152" height="64" rx="12" fill="#dde5f1" stroke="#14284b" stroke-width="2.5"/>
+<path d="M430.0 116.0 L520.0 246.0" stroke="#2f62b5" stroke-width="16" stroke-linecap="round"/><path d="M520.0 246.0 L408.0 380.0" stroke="#2f62b5" stroke-width="16" stroke-linecap="round"/><path d="M370.0 116.0 L296.0 232.0" stroke="#2f62b5" stroke-width="16" stroke-linecap="round"/>
+<path d="M296.0 232.0 L357.6 313.4" stroke="#e8873a" stroke-width="24" stroke-linecap="round"/>
+<path d="M357.6 313.4 L408.0 380.0" stroke="#e8873a" stroke-width="10" stroke-linecap="round"/>
+<circle cx="370.0" cy="116.0" r="8" fill="#fff" stroke="#14284b" stroke-width="3"/><circle cx="430.0" cy="116.0" r="8" fill="#fff" stroke="#14284b" stroke-width="3"/><circle cx="520.0" cy="246.0" r="8" fill="#fff" stroke="#14284b" stroke-width="3"/><circle cx="296.0" cy="232.0" r="8" fill="#fff" stroke="#14284b" stroke-width="3"/><circle cx="408.0" cy="380.0" r="10" fill="#fff" stroke="#14284b" stroke-width="3"/>
+<path d="M226 300 L262 290" stroke="#e8873a" stroke-width="2"/>
+<text x="190" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#e8873a" text-anchor="middle">ADJUSTABLE LINK</text><text x="560" y="400" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#7b8799" text-anchor="start">FOOT PATH</text></svg>
