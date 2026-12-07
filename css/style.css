@@ -124,6 +124,21 @@ section { padding: 100px 0; }
 .card p { color: var(--slate-2); font-size: 15.5px; }
 .card .card-venue { margin-top: 14px; font-size: 13px; color: var(--slate-3); }
 
+/* ---------- Selected work (figures from papers) ---------- */
+.figs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.fig {
+  display: flex; flex-direction: column; background: var(--card-dark); border: 1px solid #1f2a40;
+  border-radius: 14px; overflow: hidden; transition: border-color .2s, transform .2s;
+}
+.fig:hover { border-color: rgba(122, 162, 227, 0.5); transform: translateY(-2px); }
+.fig-img { position: relative; background: #fff; aspect-ratio: 4 / 3; }
+.fig-img img { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); object-fit: contain; }
+.fig figcaption { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
+.fig .card-tag { color: var(--accent); }
+.fig h3 { font-size: 17px; margin-bottom: 8px; }
+.fig figcaption p:not(.card-tag):not(.fig-venue) { color: var(--text-light-2); font-size: 14.5px; line-height: 1.6; }
+.fig-venue { margin-top: auto; padding-top: 14px; font-size: 13px; color: var(--text-light-3); }
+
 /* ---------- Publications ---------- */
 .pubs { list-style: none; margin-top: 30px; }
 .pubs li { display: grid; grid-template-columns: 70px 1fr; gap: 20px; padding: 22px 0; border-top: 1px solid var(--line-light); }
@@ -175,11 +190,13 @@ footer { border-top: 1px solid #1a2336; }
   .hero-photo { order: -1; }
   .hero-photo img { aspect-ratio: 4 / 3; object-position: 60% 20%; }
   .cards { grid-template-columns: 1fr; }
+  .figs { grid-template-columns: 1fr 1fr; gap: 18px; }
   .hide-sm { display: none; }
 }
 @media (max-width: 520px) {
   .pubs li { grid-template-columns: 1fr; gap: 4px; }
   .card { padding: 24px; }
+  .figs { grid-template-columns: 1fr; }
 }
 
 @media print {
