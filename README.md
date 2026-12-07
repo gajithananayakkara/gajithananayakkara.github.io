@@ -5,13 +5,12 @@ A single-page site with **About**, **CV** and **Portfolio** sections. Plain HTML
 ```
 index.html        ← all your content lives here (search for "EDIT:" and "[...]")
 css/style.css     ← look & feel (accent colour is --accent at the top)
-js/main.js        ← dark mode, mobile menu, portfolio filters
 assets/images/    ← photos used on the page
 ```
 
 ## Editing
 1. Open `index.html`, search for `EDIT:` and replace every `[placeholder]`.
-2. Images live in `assets/images/`. To offer a CV download, add `assets/cv.pdf` (remove `*.pdf` from `.gitignore`) and uncomment the buttons.
+2. Images live in `assets/images/`. The CV download is `assets/cv.pdf` (a copy without the phone number) — replace it to update.
 3. New project photos go in `assets/images/` (16:9 works best).
 4. To add a project, copy an `<article class="card">` block. Its `data-category` must match a filter button.
 

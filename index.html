@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Gajitha Nanayakkara — Robotics Researcher</title>
-  <meta name="description" content="Gajitha Nanayakkara: M.Eng. student and robotics researcher at the NISAR Laboratory, Kyoto University of Advanced Science. Robotic grasping, space robotics, mechanism design and haptic teleoperation." />
+  <meta name="description" content="Gajitha Nanayakkara: robotics researcher at the NISAR Laboratory, Kyoto University of Advanced Science. Robotic grasping, space robotics, mechanism design and haptic teleoperation." />
   <meta property="og:title" content="Gajitha Nanayakkara — Robotics Researcher" />
-  <meta property="og:description" content="Robotic grasping, space robotics, mechanism design and haptics. Research, publications and CV." />
-  <meta property="og:image" content="https://gajithananayakkara.github.io/assets/images/profile-robot.jpg" />
+  <meta property="og:description" content="Robotic grasping, space robotics, mechanism design and haptic teleoperation." />
+  <meta property="og:image" content="https://gajithananayakkara.github.io/assets/images/teach_2.jpg" />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231f3a68'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Georgia,serif'>GN</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,276 +16,128 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!--
-    HOW TO EDIT
-    - Images live in assets/images/.
-    - CV download is off. To turn it on: put the PDF at assets/cv.pdf, remove "*.pdf"
-      from .gitignore, and uncomment the "CV (PDF)" link in the header and intro.
-  -->
+  <!-- The full CV is served from assets/cv.pdf (linked in the header, intro and publications). -->
 
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
       <a href="#top" class="brand">Gajitha Nanayakkara</a>
-      <button class="menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#cv">CV</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <!-- <li><a class="nav-cv" href="assets/cv.pdf" download>CV (PDF)</a></li> -->
+      <ul class="nav-links">
+        <li class="hide-sm"><a href="#research">Research</a></li>
+        <li class="hide-sm"><a href="#publications">Publications</a></li>
+        <li class="hide-sm"><a href="#contact">Contact</a></li>
+        <li><a class="nav-cv" href="assets/cv.pdf" target="_blank" rel="noopener">CV</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="top">
-    <!-- ================= INTRO ================= -->
+    <!-- ============ INTRO ============ -->
     <section class="intro wrap">
-      <img class="headshot" src="assets/images/profile-robot.jpg" alt="Gajitha Nanayakkara" width="200" height="250" />
-      <div>
-        <h1>Gajitha Nanayakkara</h1>
-        <p class="role">M.Eng. Student &amp; Robotics Researcher · <a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Laboratory</a>, Kyoto University of Advanced Science</p>
-        <p>I develop interpretable, model-based methods for robotic grasping and manipulation, with projects in space robotics, mechanism design and haptic teleoperation. My master's thesis, supervised by Dr. Sajid Nisar, builds a “periodic table” of robotic grasps that selects the right grasp for a given object and task.</p>
-        <p>I have presented at iSpaRo, AROB and RSJ, collaborated with Worcester Polytechnic Institute, and teach as a TA across 11 engineering and mathematics courses.</p>
+      <div class="intro-text">
+        <p class="eyebrow">Robotics Researcher · Kyoto, Japan</p>
+        <h1>I help robots grasp, manipulate and be teleoperated reliably.</h1>
+        <p class="lead">I'm Gajitha Nanayakkara, an M.Eng. student at Kyoto University of Advanced Science (GPA 3.9/4.0), researching interpretable, model-based methods for robotic grasping in the <a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Laboratory</a> under Dr. Sajid Nisar.</p>
+        <p class="lead">I have 12 publications and submissions, 4 presented as speaker, and teach as a TA across 11 engineering and mathematics courses.</p>
+        <div class="actions">
+          <a class="btn primary" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV</a>
+          <a class="btn" href="mailto:gajitha17@gmail.com">Get in touch</a>
+        </div>
         <ul class="links">
-          <li><a href="mailto:gajitha17@gmail.com">Email</a></li>
           <li><a href="https://www.linkedin.com/in/gajitha-nanayakkara-58500920a" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><a href="https://github.com/gajithananayakkara" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <!-- <li><a href="assets/cv.pdf" download>CV (PDF)</a></li> -->
+          <li><a href="https://nisarlab.org" target="_blank" rel="noopener">NISAR Lab</a></li>
+          <!-- EDIT: <li><a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar</a></li> -->
         </ul>
+      </div>
+      <figure class="intro-photo">
+        <img src="assets/images/teach_2.jpg" alt="Gajitha Nanayakkara presenting in a lecture room" width="1200" height="1001" />
+      </figure>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section id="research" class="wrap">
+      <h2>Research</h2>
+      <div class="areas">
+        <article>
+          <h3>Robotic grasping</h3>
+          <p>A “periodic table” of grasps that predicts what each grasp can resist and selects the right one for an object and task. Validated on three robot hands across 6,508 simulated grasps.</p>
+          <p class="venue">M.Eng. thesis · HMDS 2027 · RSJ 2024</p>
+        </article>
+        <article>
+          <h3>Space robotics</h3>
+          <p>Identifying the mass and inertia of a payload captured by a free-floating manipulator using only joint encoders and a gyroscope.</p>
+          <p class="venue">iSpaRo 2026</p>
+        </article>
+        <article>
+          <h3>Mechanism design</h3>
+          <p>A remote-centre-of-motion surgical manipulator built with Worcester Polytechnic Institute, and a singularity-free five-bar bipedal leg.</p>
+          <p class="venue">AROB 2025 · RSJ 2025 · ICCAS 2026</p>
+        </article>
+        <article>
+          <h3>Haptics &amp; teleoperation</h3>
+          <p>A low-cost IMU glove for robot-hand control, and force-feedback interfaces for hand assessment and orbital servicing.</p>
+          <p class="venue">AROB 2025 · HMDS 2027</p>
+        </article>
       </div>
     </section>
 
-    <div class="wrap">
-      <dl class="facts">
-        <div><dt>12</dt><dd>publications &amp; submissions</dd></div>
-        <div><dt>4</dt><dd>conference talks as presenter</dd></div>
-        <div><dt>3.9</dt><dd>M.Eng. GPA (of 4.0)</dd></div>
-        <div><dt>11</dt><dd>courses as teaching assistant</dd></div>
-      </dl>
-      <p class="interests"><span>Research interests</span> Robotic grasping &amp; manipulation · Space robotics · Mechanism design · Haptics &amp; teleoperation · Soft robotics</p>
-    </div>
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications" class="wrap">
+      <h2>Selected publications</h2>
+      <ol class="pubs">
+        <li>
+          <span class="pt">Closed-Form Identification Framework of Captured Payload Inertia for a Free-Floating Space Manipulator</span>
+          <span class="pa"><b>G. G. Nanayakkara</b>, K. H. Joshi, S. Nisar</span>
+          <span class="pv">iSpaRo 2026</span>
+        </li>
+        <li>
+          <span class="pt">Predicting Disturbance Resistance of a Soft Pneumatic Gripper from Measured Contact Pressure</span>
+          <span class="pa"><b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</span>
+          <span class="pv">HMDS 2027 · accepted</span>
+        </li>
+        <li>
+          <span class="pt">Minimalist IMU-Based Glove for Real-Time Finger Tracking for Robot Teleoperation</span>
+          <span class="pa"><b>J. A. G. G. Nanayakkara</b>, P. Suriyasomboon, S. Nisar</span>
+          <span class="pv">AROB 2025</span>
+        </li>
+        <li>
+          <span class="pt">Design and Realization of a Surgical Manipulator Based on 2-DoF Remote-Center-of-Motion Planar Mechanism</span>
+          <span class="pa">A. Thapliya, M. Kirwan, <b>G. Nanayakkara</b>, A. Powell, C. Chamzas, S. Nisar</span>
+          <span class="pv">AROB 2025</span>
+        </li>
+        <li>
+          <span class="pt">Determining the Minimal Number of Contact Points for Stable Grasping</span>
+          <span class="pa"><b>G. Nanayakkara</b>, K. Meitani, J. Char, F. Haque, N. Ranadive, A. Majumder, S. Nisar</span>
+          <span class="pv">RSJ 2024</span>
+        </li>
+      </ol>
+      <p class="more">Full list of 12 publications in my <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>.</p>
+    </section>
 
-    <!-- ================= RESEARCH ================= -->
-    <section id="research" class="wrap">
-      <h2>Selected research</h2>
-
-      <article class="project">
-        <div class="figure figure-stat"><b>6,508</b><span>grasps mapped on 3 robot hands</span></div>
-        <div>
-          <h3>A “Periodic Table” of Robotic Grasping</h3>
-          <p class="meta">M.Eng. thesis · 2025 – present · lead researcher</p>
-          <p>An interpretable alternative to black-box grasp selection. Each grasp is described by a robot-independent contact graph, grouped into elements, and given static and dynamic capability models built from grasp-matrix and Newton–Euler analysis.</p>
-          <p class="result"><b>Result:</b> one table describes the Kinova Gen3 Lite, Kinova JACO and Allegro Hand. Across ~6,000 MuJoCo disturbance tests, grasp structure significantly predicted capability for coupled and underactuated hands (p &lt; 0.001); the analytical model matched simulation within 8–18% median error.</p>
-          <p class="tools">MuJoCo · Grasp-matrix modelling · Newton–Euler dynamics · Permutation testing</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="figure figure-stat"><b>0</b><span>force/torque sensors or cameras needed</span></div>
-        <div>
-          <h3>Payload Identification for Free-Floating Space Manipulators</h3>
-          <p class="meta">iSpaRo 2026 · first author, presenter</p>
-          <p>A closed-form, non-iterative method that identifies a captured payload's mass, moment of inertia and centre-of-mass offset using only joint encoders and a gyroscope, with a two-manoeuvre excitation strategy and derived observability conditions.</p>
-          <p class="result"><b>Result:</b> reliable identification from 5 kg payloads (7.7% of a 65 kg spacecraft–arm system) in nonlinear MATLAB simulation with encoder noise.</p>
-          <p class="tools">MATLAB · Multibody dynamics · System identification</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <img class="figure" src="assets/images/project-surgical-robot.jpg" alt="Kinematic diagram of the surgical RCM manipulator" loading="lazy" />
-        <div>
-          <h3>Surgical Manipulator with a 2-DoF Remote-Centre-of-Motion Mechanism</h3>
-          <p class="meta">AROB 2025 · co-author, presenter · with Worcester Polytechnic Institute (USA)</p>
-          <p>A compact RCM manipulator for minimally invasive surgery, teleoperated through ROS 2 with DYNAMIXEL motors and a sigma.7 haptic controller.</p>
-          <p class="result"><b>Result:</b> 35° pitch and yaw and ±80 mm translation from a planar mechanism with a 50% smaller footprint.</p>
-          <p class="tools">ROS 2 · DYNAMIXEL · sigma.7 · Mechanism design</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <img class="figure" src="assets/images/project-imu-glove.jpg" alt="IMU glove controlling a robotic finger" loading="lazy" />
-        <div>
-          <h3>Minimalist IMU-Based Teleoperation Glove</h3>
-          <p class="meta">AROB 2025 · first author, presenter</p>
-          <p>A low-cost glove that tracks finger motion with MPU-6050 IMUs and a tendon-linked potentiometer that calibrates to each user's finger length. Data streams through Arduino to MATLAB, where D-H inverse kinematics drive a 4-DoF robotic finger without cameras.</p>
-          <p class="result"><b>Result:</b> real-time teleoperation with a 10–15% posture discrepancy using only two IMUs.</p>
-          <p class="tools">Arduino · MATLAB · IMUs · Kinematics</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <img class="figure" src="assets/images/project-five-bar-leg.jpg" alt="Five-bar closed-chain bipedal leg" loading="lazy" />
-        <div>
-          <h3>Five-Bar Closed-Chain Bipedal Leg &amp; Mode-Switching Actuator</h3>
-          <p class="meta">RSJ 2025 · AROB 2026 · ICCAS 2026 · co-author</p>
-          <p>A leg that holds a straight-leg stance without kinematic singularities, sized with femur-to-tibia-ratio and Grashof benchmarks and analysed with closed-form Jacobians and Euler–Lagrange dynamics, plus a 3D-printed actuator that switches between rotary and linear motion.</p>
-          <p class="result"><b>Result:</b> mode switching in 0.34–0.65 s and linear extension at 13.3 mm/s.</p>
-          <p class="tools">Kinematics · Dynamics · 3D printing · Servo control</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="figure figure-stat"><b>19–28%</b><span>underestimate from point-contact models</span></div>
-        <div>
-          <h3>Pressure-Informed Grasp Stability for Soft Grippers</h3>
-          <p class="meta">HMDS 2027 · first author</p>
-          <p>Predicts how much disturbance a three-finger soft pneumatic gripper can resist before slipping, using piezoresistive pressure arrays and magnetic shear sensing in a distributed-contact wrench model solved as a linear program.</p>
-          <p class="result"><b>Result:</b> the pressure distribution, not just total force, sets tilting resistance (up to 11% lower when non-uniform). Experimental validation is planned.</p>
-          <p class="tools">Tactile sensing · Contact mechanics · Optimisation</p>
-        </div>
-      </article>
-
-      <h3 class="subhead">Other projects</h3>
-      <ul class="others">
-        <li><span class="o-title">Haptic interfaces for teleoperation and hand assessment</span><span class="o-desc">Unity-based Dexmo glove assessment and a VR comparison of wearable vs. world-grounded feedback for orbital servicing. HMDS 2027.</span><span class="o-year">2026</span></li>
-        <li><span class="o-title">Minimal-contact grasp stability</span><span class="o-desc">B.Eng. thesis: minimum contacts and link lengths for stable 2D/3D grasps using five grasp-quality metrics. RSJ 2024, presenter.</span><span class="o-year">2024</span></li>
-        <li><span class="o-title">Hyperelastic models for soft 3D-printable TPU</span><span class="o-desc">Tensile testing of 60A/70A TPU; Mooney–Rivlin, Ogden and Yeoh fits in Ansys. AROB 2025.</span><span class="o-year">2025</span></li>
-        <li><span class="o-title">Reliability of 3D-printed carbon-fibre lathe jigs</span><span class="o-desc">Industry project with MATSUI MFG.: led analysis of 200+ ASTM compression tests; recommended infills keeping 78–83% strength at 34–46% lower cost.</span><span class="o-year">2023 – 24</span></li>
-        <li><span class="o-title"><a href="https://kyorabo.com" target="_blank" rel="noopener">Kyorabo</a>, research-collaboration platform</span><span class="o-desc">React Native and Supabase app matching researchers by field; 80 researchers from 18 countries in its first week.</span><span class="o-year">2026 –</span></li>
-        <li><span class="o-title">Automated agarose gel gradient-forming system</span><span class="o-desc">Stepper-driven dual-syringe system depositing a 3.0–0.5% gradient. RSJ 2024.</span><span class="o-year">2024 – 25</span></li>
+    <!-- ============ AT A GLANCE ============ -->
+    <section class="wrap">
+      <h2>At a glance</h2>
+      <ul class="glance">
+        <li><span class="when">2025 – 2027</span><span>M.Eng., Mechanical &amp; Electrical Systems Engineering, Kyoto University of Advanced Science</span></li>
+        <li><span class="when">2021 – 2025</span><span>B.Eng., Mechanical &amp; Electrical Systems Engineering, Kyoto University of Advanced Science</span></li>
+        <li><span class="when">2023 – now</span><span>Teaching Assistant, 11 undergraduate engineering and mathematics courses</span></li>
+        <li><span class="when">2026</span><span>Intern, J. MORITA MFG. CORP. (medical devices)</span></li>
       </ul>
     </section>
 
-    <!-- ================= PUBLICATIONS ================= -->
-    <section id="publications" class="wrap">
-      <h2>Publications</h2>
-      <p class="note">Bold marks my name. ★ marks talks I presented.</p>
-
-      <h3 class="year">2027</h3>
-      <ol class="pubs">
-        <li><span class="pt">Predicting Disturbance Resistance of a Soft Pneumatic Gripper from Measured Contact Pressure</span><span class="pa"><b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</span><span class="pv">HMDS 2027 (two-page abstract) · accepted</span></li>
-        <li><span class="pt">A Gamified Assessment of Hand-Motor Control Using a Force-Feedback Glove</span><span class="pa">K. Meitani, <b>G. G. Nanayakkara</b>, S. Nisar</span><span class="pv">HMDS 2027 (two-page abstract) · accepted</span></li>
-        <li><span class="pt">Wearable vs. World-Grounded Kinesthetic Feedback: A VR-Based Comparative Analysis for Contact-Rich Space Telemanipulation Tasks</span><span class="pa">K. H. Joshi, <b>G. G. Nanayakkara</b>, S. Nisar</span><span class="pv">HMDS 2027 (two-page abstract) · under review</span></li>
-      </ol>
-
-      <h3 class="year">2026</h3>
-      <ol class="pubs">
-        <li><span class="pt">Closed-Form Identification Framework of Captured Payload Inertia for a Free-Floating Space Manipulator ★</span><span class="pa"><b>G. G. Nanayakkara</b>, K. H. Joshi, S. Nisar</span><span class="pv">International Conference on Space Robotics (iSpaRo 2026)</span></li>
-        <li><span class="pt">Design and Kinematic Analysis of a Five-Bar Closed-Chain Bipedal Leg Architecture</span><span class="pa">M. G. Chandramohan, <b>G. G. Nanayakkara</b>, K. Meitani, S. Nisar</span><span class="pv">26th Int. Conf. on Control, Automation and Systems (ICCAS 2026)</span></li>
-        <li><span class="pt">Design and Development of Mode-Switching Linear–Rotary Actuation Mechanism for Enhanced Versatility of Closed-Chain Bipedal Legs</span><span class="pa">M. G. Chandramohan, K. Meitani, <b>G. G. Nanayakkara</b>, S. Nisar</span><span class="pv">31st Int. Symp. on Artificial Life and Robotics (AROB 2026)</span></li>
-      </ol>
-
-      <h3 class="year">2025</h3>
-      <ol class="pubs">
-        <li><span class="pt">Bridging Efficiency and Versatility: Design of a Parallel Five-Bar Leg Architecture for Bipedal Robots</span><span class="pa">M. G. Chandramohan, <b>J. A. G. G. Nanayakkara</b>, S. Nisar</span><span class="pv">43rd Annual Conf. of the Robotics Society of Japan (RSJ 2025)</span></li>
-        <li><span class="pt">Minimalist IMU-Based Glove for Real-Time Finger Tracking for Robot Teleoperation ★</span><span class="pa"><b>J. A. G. G. Nanayakkara</b>, P. Suriyasomboon, S. Nisar</span><span class="pv">30th Int. Symp. on Artificial Life and Robotics (AROB 2025)</span></li>
-        <li><span class="pt">Design and Realization of a Surgical Manipulator Based on 2-DoF Remote-Center-of-Motion Planar Mechanism ★</span><span class="pa">A. Thapliya, M. Kirwan, <b>G. Nanayakkara</b>, A. Powell, C. Chamzas, S. Nisar</span><span class="pv">AROB 2025</span></li>
-        <li><span class="pt">Finite Element Analysis of Highly-Flexible 3D Printable TPU: Evaluation of Material Properties and Hyperelastic Parameters of 60A and 70A Grades</span><span class="pa">K. Meitani, <b>G. Nanayakkara</b>, R. M. Suarez Flores, S. Nisar</span><span class="pv">AROB 2025</span></li>
-      </ol>
-
-      <h3 class="year">2024</h3>
-      <ol class="pubs">
-        <li><span class="pt">Determining the Minimal Number of Contact Points for Stable Grasping: An Investigation Using the Grasp Matrix and Quality Indices ★</span><span class="pa"><b>G. Nanayakkara</b>, K. Meitani, J. Char, F. Haque, N. Ranadive, A. Majumder, S. Nisar</span><span class="pv">42nd Annual Conf. of the Robotics Society of Japan (RSJ 2024)</span></li>
-        <li><span class="pt">Design and Development of an Automated Agarose Gel Gradient-Forming System</span><span class="pa">J. Char, K. Meitani, <b>G. Nanayakkara</b>, N. Ranadive, A. Majumder, F. Haque, N. Prévost, S. Nisar</span><span class="pv">RSJ 2024</span></li>
-      </ol>
-    </section>
-
-    <!-- ================= CV ================= -->
-    <section id="cv" class="wrap">
-      <h2>CV</h2>
-
-      <div class="cv-row">
-        <h3>Education</h3>
-        <div>
-          <div class="item">
-            <p class="item-head"><span><b>Master of Engineering</b>, Mechanical and Electrical Systems Engineering</span><span class="date">2025 – 2027 (expected)</span></p>
-            <p class="item-sub">Kyoto University of Advanced Science · GPA 3.9/4.0 · Supervisor: Dr. Sajid Nisar</p>
-            <p class="item-sub">Thesis: Towards a “Periodic Table” of Robotic Grasping: A Policy for Optimal Grasp Selection Based on Object and Task Parameters</p>
-          </div>
-          <div class="item">
-            <p class="item-head"><span><b>Bachelor of Engineering</b>, Mechanical and Electrical Systems Engineering</span><span class="date">2021 – 2025</span></p>
-            <p class="item-sub">Kyoto University of Advanced Science · GPA 3.7/4.0 · Supervisor: Dr. Sajid Nisar</p>
-            <p class="item-sub">Thesis: A Minimal-Contact Grasp Stability Framework for Robust Robotic Grasping</p>
-          </div>
-          <div class="item">
-            <p class="item-head"><span><b>Diploma of Engineering (Accelerated)</b></span><span class="date">2019 – 2020</span></p>
-            <p class="item-sub">UTS Insearch Sri Lanka (University of Technology Sydney) · GPA 6.5/7.0</p>
-          </div>
-          <div class="item">
-            <p class="item-head"><span><b>Diploma in International Relations</b></span><span class="date">2020 – 2021</span></p>
-            <p class="item-sub">Bandaranaike Centre for International Studies, Colombo · Grade A</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="cv-row">
-        <h3>Experience</h3>
-        <div>
-          <div class="item">
-            <p class="item-head"><span><b>Graduate Student Researcher</b>, NISAR Laboratory, KUAS</span><span class="date">2025 – present</span></p>
-            <p class="item-sub">Grasp selection, space-manipulator identification, soft-gripper sensing and haptic teleoperation. Undergraduate researcher in the same lab, 2022 – 2025.</p>
-          </div>
-          <div class="item">
-            <p class="item-head"><span><b>Teaching Assistant</b>, Kyoto University of Advanced Science</span><span class="date">2023 – present</span></p>
-            <p class="item-sub">11 undergraduate courses, including Introduction to Robotic Manipulators, Actuator Systems, Mechatronics Laboratories 1–3, Fourier Analysis and PDEs, and Calculus and Linear Algebra. Lab instruction, quiz and assignment marking, lab inventory.</p>
-          </div>
-          <div class="item">
-            <p class="item-head"><span><b>International Sales and Marketing Intern</b>, J. MORITA MFG. CORP.</span><span class="date">Summer 2026</span></p>
-            <p class="item-sub">Medical-device manufacturing, ISO quality systems and design for serviceability; produced service and repair training materials for dental and medical X-ray devices.</p>
-          </div>
-          <div class="item">
-            <p class="item-head"><span><b>Student-for-Student Peer Mentor</b>, KUAS</span><span class="date">2022 – 2025</span></p>
-            <p class="item-sub">One-to-one academic mentoring for incoming students and helpdesk tutoring across undergraduate courses.</p>
-          </div>
-          <div class="item">
-            <p class="item-head"><span><b>Product Tester (Intern)</b>, Tamai Investment Educations Co., Ltd.</span><span class="date">2023</span></p>
-            <p class="item-sub">Evaluated mathematics learning packages and online question banks; wrote usability reports.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="cv-row">
-        <h3>Skills</h3>
-        <dl class="skills">
-          <dt>Modelling</dt><dd>Kinematics, dynamics, control systems, mathematical modelling, FEA (Ansys), data analysis</dd>
-          <dt>Software</dt><dd>Python, MATLAB, Simulink, C, C++, C#, ROS 2, MuJoCo, Unity</dd>
-          <dt>Design</dt><dd>Autodesk Fusion, mechanism design, 3D printing</dd>
-          <dt>Hardware</dt><dd>Arduino, STM32 Nucleo, Raspberry Pi, IMU sensors, DYNAMIXEL</dd>
-          <dt>Languages</dt><dd>Sinhala (native), English (full professional), Japanese, French (elementary)</dd>
-        </dl>
-      </div>
-
-      <div class="cv-row">
-        <h3>Honours</h3>
-        <div>
-          <p class="line"><span>KUAS-E Scholarship, Kyoto University of Advanced Science</span><span class="date">2021 – present</span></p>
-          <p class="line"><span>Sri Lanka to Sydney Scholarship, UTS Insearch Sri Lanka</span><span class="date">2019 – 2020</span></p>
-          <p class="line"><span>Commonwealth of Learning Scholarship</span><span class="date">2019</span></p>
-          <p class="line"><span>FIDE Arena International Master (2016) and Arena FIDE Master (2015)</span><span class="date">Chess</span></p>
-        </div>
-      </div>
-
-      <div class="cv-row">
-        <h3>Service &amp; activities</h3>
-        <div>
-          <p class="line"><span>Student Member, IEEE and Robotics Society of Japan</span><span class="date">2024 – present</span></p>
-          <p class="line"><span>Founder, Vice President and President, KUAS Chess Circle; represented Sri Lanka at the FIDE World Schools and Asian Schools Chess Championships</span></p>
-          <p class="line"><span>Volunteer with United Nations Volunteers, Library of Congress <i>By the People</i> and HelpAge Sri Lanka</span></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CONTACT ================= -->
+    <!-- ============ CONTACT ============ -->
     <section id="contact" class="wrap contact">
       <h2>Contact</h2>
-      <p>I welcome conversations about research collaborations and engineering roles. I also offer tutoring in robotics, control and engineering mathematics, and chess coaching.</p>
-      <p class="contact-lines">
-        <a href="mailto:gajitha17@gmail.com">gajitha17@gmail.com</a>
-        <span>·</span>
-        <a href="mailto:2025mm24@kuas.ac.jp">2025mm24@kuas.ac.jp</a>
-        <span>·</span>
-        NISAR Laboratory, Kyoto University of Advanced Science, Kyoto, Japan
-      </p>
-      <!-- EDIT: add Google Scholar / Chess.com links to the .links list in the intro -->
+      <p>I'm open to PhD positions, research collaborations and robotics engineering roles.</p>
+      <p><a class="email" href="mailto:gajitha17@gmail.com">gajitha17@gmail.com</a></p>
     </section>
   </main>
 
   <footer class="wrap">
     <span>© <span id="year"></span> Gajitha Nanayakkara</span>
-    <a href="#top">Back to top ↑</a>
+    <span>Kyoto, Japan</span>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
