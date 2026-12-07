@@ -1,60 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
 <defs>
-<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e1e8f3"/></pattern>
-<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14284b"/></marker>
-<marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8873a"/></marker>
-
-    <marker id="ia" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f3a68"/></marker>
-  
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121b2e"/><stop offset="1" stop-color="#0a0e17"/></linearGradient>
+<radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#2b5cab" stop-opacity=".28"/><stop offset="1" stop-color="#2b5cab" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#7aa2e3" opacity=".10"/></pattern>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8db3ef"/><stop offset=".5" stop-color="#4d7fd0"/><stop offset="1" stop-color="#2b5cab"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9eef7"/><stop offset="1" stop-color="#9fb0cc"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26344f"/><stop offset="1" stop-color="#172036"/></linearGradient>
+<linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8873a"/></linearGradient>
+<linearGradient id="heat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a6dc0"/><stop offset=".45" stop-color="#5fc1d2"/><stop offset=".75" stop-color="#ffc27a"/><stop offset="1" stop-color="#e8573a"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+<marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#7aa2e3"/></marker>
+<marker id="aa" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1L9 5L0 9z" fill="#f2a65a"/></marker>
 </defs>
-<rect width="480" height="360" fill="#f5f8fd"/><rect width="480" height="360" fill="url(#g)"/>
-<g transform="translate(10 -5) scale(1.15)">
-  <defs>
-    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14284b"/></marker>
-  </defs>
-  
-  <!-- glove -->
-  <g transform="translate(40 52)">
-    <rect x="-14" y="-14" width="104" height="132" rx="14" fill="#ffffff"/>
-    <g fill="#14284b">
-      <rect x="10" y="40" width="50" height="52" rx="12"/>
-      <rect x="10" y="4" width="11" height="44" rx="5.5"/><rect x="23" y="-2" width="11" height="50" rx="5.5"/>
-      <rect x="36" y="0" width="11" height="48" rx="5.5"/><rect x="49" y="10" width="11" height="40" rx="5.5"/>
-      <rect x="54" y="52" width="11" height="30" rx="5.5" transform="rotate(-38 59 67)"/>
-    </g>
-    <g fill="#e8873a"><circle cx="15.5" cy="9" r="3.2"/><circle cx="28.5" cy="3" r="3.2"/><circle cx="41.5" cy="5" r="3.2"/><circle cx="54.5" cy="15" r="3.2"/></g>
-    <text x="38" y="112" font-size="10.5" font-weight="700" fill="#14284b" text-anchor="middle">Force-feedback</text>
-  </g>
-  <text x="78" y="179" font-size="10.5" font-weight="700" fill="#14284b" text-anchor="middle">glove</text>
-  <!-- arrows glove <-> game -->
-  <path d="M140 92h62" stroke="#14284b" stroke-width="1.6" marker-end="url(#ia)"/>
-  <path d="M140 116h62" stroke="#e8873a" stroke-width="1.6" marker-start="url(#ia)"/>
-  <text x="171" y="85" font-size="8.5" fill="#5b6b85" text-anchor="middle">finger motion</text>
-  <text x="171" y="130" font-size="8.5" fill="#e8873a" text-anchor="middle">resistive force</text>
-  <!-- game screen -->
-  <g transform="translate(212 52)">
-    <rect x="0" y="0" width="140" height="96" rx="8" fill="#14284b"/>
-    <rect x="62" y="96" width="16" height="12" fill="#94a3b8"/><rect x="44" y="106" width="52" height="5" rx="2" fill="#94a3b8"/>
-    <path d="M16 70C36 30 56 72 76 44S112 20 126 34" fill="none" stroke="#7aa2e3" stroke-width="1.6" stroke-dasharray="3 3"/>
-    <path d="M110 22l3.1 6.3 7 1-5 4.9 1.2 6.9-6.3-3.3-6.3 3.3 1.2-6.9-5-4.9 7-1z" fill="#f2c14e"/>
-    <circle cx="76" cy="44" r="5" fill="#e8873a"/>
-  </g>
-  <text x="282" y="179" font-size="10.5" font-weight="700" fill="#14284b" text-anchor="middle">Three assessment games</text>
-  <!-- down to profile -->
-  <path d="M282 188v20" stroke="#14284b" stroke-width="1.6" marker-end="url(#ia)"/>
-  <g transform="translate(150 214)">
-    <rect x="0" y="0" width="210" height="70" rx="10" fill="#ffffff"/>
-    <text x="14" y="20" font-size="10.5" font-weight="700" fill="#14284b">Hand profile</text>
-    <g font-size="8.5" fill="#5b6b85">
-      <text x="14" y="38">Precision</text><text x="14" y="51">Independence</text><text x="14" y="64">Force steadiness</text>
-    </g>
-    <rect x="100" y="31" width="84" height="7" rx="3.5" fill="#dfe5ef"/><rect x="100" y="31" width="66" height="7" rx="3.5" fill="#2b5cab"/>
-    <rect x="100" y="44" width="84" height="7" rx="3.5" fill="#dfe5ef"/><rect x="100" y="44" width="54" height="7" rx="3.5" fill="#2b5cab"/>
-    <rect x="100" y="57" width="84" height="7" rx="3.5" fill="#dfe5ef"/><rect x="100" y="57" width="72" height="7" rx="3.5" fill="#2b5cab"/>
-  </g>
-  
-  
-  
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#dots)"/>
+<ellipse cx="420" cy="230" rx="380" ry="260" fill="url(#halo)"/>
 
+<g filter="url(#shadow)"><g transform="translate(78 100) scale(1.0)" fill="url(#blue)" stroke="#9fbdf0" stroke-width="2"><rect x="6" y="22" width="26" height="148" rx="13"/><rect x="36" y="2" width="26" height="168" rx="13"/><rect x="66" y="8" width="26" height="162" rx="13"/><rect x="96" y="30" width="26" height="140" rx="13"/><rect x="-22" y="150" width="26" height="92" rx="13" transform="rotate(-38 -9 196)"/><rect x="0" y="120" width="128" height="130" rx="36"/></g></g>
+<path d="M97 134v-34" stroke="#f2a65a" stroke-width="4" stroke-linecap="round" marker-start="url(#aa)"/><path d="M127 114v-34" stroke="#f2a65a" stroke-width="4" stroke-linecap="round" marker-start="url(#aa)"/><path d="M157 120v-34" stroke="#f2a65a" stroke-width="4" stroke-linecap="round" marker-start="url(#aa)"/><path d="M187 142v-34" stroke="#f2a65a" stroke-width="4" stroke-linecap="round" marker-start="url(#aa)"/>
+<path d="M290 232H380" stroke="#7aa2e3" stroke-width="3.5" marker-end="url(#ab)"/>
+<path d="M290 268H380" stroke="#f2a65a" stroke-width="3.5" marker-start="url(#aa)"/>
+<g filter="url(#shadow)">
+ <rect x="404" y="104" width="320" height="206" rx="18" fill="url(#dark)" stroke="#3b4c6e" stroke-width="2"/>
+ <rect x="546" y="310" width="36" height="34" fill="#26344f"/><rect x="500" y="340" width="128" height="12" rx="6" fill="#26344f"/>
 </g>
+<path d="M440 262 C490 170 540 280 590 196 S670 150 690 170" fill="none" stroke="#7aa2e3" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<circle cx="590" cy="196" r="10" fill="url(#amber)" filter="url(#glow)"/>
+<path d="M690 148 l7 14 15 2 -11 11 3 15 -14 -7 -14 7 3 -15 -11 -11 15 -2z" fill="#ffd49e"/>
+<g transform="translate(470 392)">
+ <rect x="0" y="0" width="190" height="12" rx="6" fill="#26344f"/><rect x="0" y="0" width="150" height="12" rx="6" fill="url(#blue)"/>
+ <rect x="0" y="24" width="190" height="12" rx="6" fill="#26344f"/><rect x="0" y="24" width="118" height="12" rx="6" fill="url(#blue)"/>
+ <rect x="0" y="48" width="190" height="12" rx="6" fill="#26344f"/><rect x="0" y="48" width="168" height="12" rx="6" fill="url(#blue)"/>
+</g>
+<text x="565" y="480" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#8a97ad" text-anchor="middle">HAND PROFILE</text><text x="170" y="480" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5" fill="#8a97ad" text-anchor="middle">FORCE FEEDBACK</text>
 </svg>
